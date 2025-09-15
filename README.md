@@ -3,7 +3,6 @@ Quaehirrh'rim Language Project
 
 key elements
 * `wordlists/` -- word lists, CSV format, by part of speech
-* `show-translations/` -- translations of the MLP'fim show scripts
 * `other-docs/` -- other translations & original texts from Quaehirrh
 
 some ideas for supplementary sources
