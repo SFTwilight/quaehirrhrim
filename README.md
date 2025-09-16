@@ -2,6 +2,7 @@ Quaehirrh'rim Language Project
 ==============================
 
 key elements
+* `candidates.txt` -- candidate word lists, under review
 * `wordlists/` -- word lists, CSV format, by part of speech
 * `other-docs/` -- other translations & original texts from Quaehirrh
 
