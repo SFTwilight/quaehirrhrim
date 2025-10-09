@@ -15,7 +15,8 @@ key elements
 * `KinSyl.md` -- aultum'shi syllabary, coinciding with Unicode Canadian Syllabics
 * `candidates.md` -- candidate word lists, under review
 * `wordlists/` -- word lists, CSV format, by part of speech
-* `other-docs/` -- other translations & original texts from Quaehirrh
+* `hirshi/` -- lists of KanShi and/or HĩrShi readings, CSV format
+* `other-docs/` -- other translations & original texts from Quaehĩrrh
 
 misc IT TODOs:
 - [ ] {Mac} file bug reports for Canadian Syllabics rendering in Emacs, iTerm
