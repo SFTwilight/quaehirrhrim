@@ -69,8 +69,8 @@ echo total +$(check_wordlists wordlists/*B.csv) words grade-B, target range {+85
 echo total $TOKI_PONA vocab \($TOKI_PONA_PLACED placed\) for cf-toki-pona-frontier.csv, goal $TOKI_PONA_GOAL
 echo - use grep \"\\.\\.\\.\" cf-toki-pona-frontier.csv to triage incomplete
 echo - use grep \"?\" cf-toki-pona-frontier.csv to triage items for review
-echo - use grep \"\\\(=\" cf-toki-pona-frontier.csv to count already placed "in" A/B
-echo - use grep \"\\\(?\" cf-toki-pona-frontier.csv to triage potential-to-place
+echo - use grep \"\(=\" cf-toki-pona-frontier.csv to count already placed "in" A/B
+echo - use grep \"\(?\" cf-toki-pona-frontier.csv to triage potential-to-place
 echo - use grep \"?need\" cf-toki-pona-frontier.csv to triage potential extra A-list
 echo total $BASIC_ENGLISH vocab for cf-basic-english.csv, goal $BASIC_ENGLISH_GOAL
 echo total $SPREAD lines of kinsyl-spread.csv, goal $SPREAD_GOAL

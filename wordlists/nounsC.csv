@@ -118,7 +118,6 @@ aurmit, "homework", VN, ᐋᕐᒥᑦ, ?
 auroh, "bull", VN, ᐋᕈᒃ, ?
 autan, "point of view, personal/subjective experience of a situation", V', ᐋᑕᓐ, ?
 autan'rĩh, "personal/subjective opinion", V'+N, ᐋᑕᓐᐧᕇᒃ, ?
-autemit, "change, revision", A'+N, ᐋᑌᒥᑦ, ?
 aurtseb, "repulsive/ugly/unpleasant/discordant noise", VN, ᐋᕐᒉᑉ, ?
 aurtserĩt, "unpleasant/difficult thing to hear, difficult news", VNN, ᐋᒉᕇᑦ, ?
 ayiche'hnym, "assistant, 'handyman' cf repairs", VN+N, ᐊᔨᒉᐧᑭᓂᒻ, ?
@@ -134,7 +133,7 @@ Bar, "{TRB} shadow, shade, ashes, *remnant after fire", N, ᙮ᐸᕐ, ?
 BeiRĩm, "cheerful mood, bright mood, light, illumination", NN, ᙮ᐯᐤ᙮ᕇᒻ, ?
 beishibai, "white chalk", NVN, ᐯᐤᔑᐸᐃ, ?
 bifĩchet, "budget, account", NVN, ᐱᕖᒉᑦ, ?
-bilets, "fish", NN, ᐱᓓᒡ, ?
+bilets/bĩlets, "fish", NN, ᐱᓓᒡ/ᐲᓓᒡ, ?
 bĩlshiw{li}, "wormy {e.g. apple}, *worm", NN{'}, ᐲᓪᔑᔾ{ᓕ}, ?
 bĩm, "speck/particle", N, ᐲᒻ, ?
 bimĩl, rain {?dialectal}, ?, ᐱᒦᓪ, ?
@@ -431,7 +430,6 @@ ilmĩn, "filly", A+N, ᐃᓪᒥᓐ, 少女
 ilmĩnbĩz, "ladybug", A+NN, ᐃᓪᒦᓐᐲᔅ, ?
 ilnim, "baby, infant", A+N, ᐃᓪᓂᒻ, ?
 ilnim'Reĩ, "baby shower, infant presentation", AN+N, ᐃᓪᓂᒻᐧ᙮ᕃᐤ, ?
-ilruf, "lizard, small reptile", AN, ᐃᓪᕉᕝ, ?
 ilruĩ, "baby/juvenile dragon", AN, ᐃᓪᕉᐄ, ?
 iltau'qukap, "mid-propered noun {grammar}", AA+N, ᐃᓪᑖᐧᖂᑲᑉ, ?
 ilufĩr, "sapling", AVN, ᐃᓘᕖᕐ, ?
@@ -498,7 +496,6 @@ laauhof, "preserved", A+N, ᓛᐤᑯᕝ, ?
 laaukets, "grudge, bad blood", AN, ᓛᐤᑫᒡ, ?
 laaumol, "preserve, preserved sauce", A+N, ᓛᒧᓪ, ?
 Laaum'TakRoun, "town/city clock", PN+NN, ᙮ᓛᐤᒻᐧ᙮ᑕᒃ᙮ᕈᐤᓐ, ?
-laaunih, "patience", PN+V, ᓛᐤᓂᒃ, ?
 LaaunSha, "temporal correspondence {?cf augury-contact vocab}", NN, ᙮ᓛᐤᓐ᙮ᔕ, ?
 LaaunTaf, "calendar, timekeeping scheme", PN+V, ᙮ᓛᐤᓐ᙮ᑕᕝ, ?
 laau{n}tak, "schedule, division of labour, property boundary, local time", PN+V, ᓛᐤ{ᓐ}ᐧᑕᒃ, ?
@@ -572,7 +569,6 @@ lĩfim, "balance, relation of concepts, ?equivalence", VS+N, ᓖᕕᒻ, ?
 lĩfĩ'ilnim, baby sibling, VV+PN+N, ᓖᕖᐧᐃᓪᓂᒻ, ?
 lĩfĩr, "lineage", VN, ᓖᕖᕐ, ?
 Lih, "shape, form, outline", N, ᙮ᓕᒃ, ?
-Lim, ice / stasis / stagnation, N, ᙮ᓕᒻ, ?
 Lĩmĩl, rain {in the sky}, N'N, ᙮ᓖᒦᓪ, ?
 LĩmTahBip, "period {sentence ending} :grammar:", VN, ᙮ᓖᒻ᙮ᑕᒃ᙮ᐱᑉ, ?
 linin, "solid matter, solid object", VN, ᓕᓂᓐ, ?
@@ -601,7 +597,6 @@ Lor, mountain/peak, N, ᙮ᓗᕐ, ?
 Lorm, castle/stronghold, N, ᙮ᓗᕐᒻ, 城
 LoTah, "~hour {of the evening/night}", NN, ᙮ᓗ᙮ᑕᒃ, ?
 LoTar, lunar imprisonment, NN, ᙮ᓗ᙮ᑕᕐ, ?
-lufĩr, tree (plant), N, ᓘᕖᕐ, ?
 lufĩrkiw, "tree root", VNN, ᓘᕖᕐᑭᔾ, ?
 lufĩrlin, "branch", VNN, ᓛᕖᕐᓕᓐ, ?
 lufur, "fertilizer, compost", VN, ᓘᕘᕐ, ?
@@ -659,13 +654,11 @@ mĩlbĩroul, "water pipe", NNN, ᒦᓪᐲᕈᐤᓪ, ?
 mĩleh, "bottle, bucket", NN, ᒦᓓᒃ, ?
 mĩle{ts/ch}, "fish {more usually 'bilets'}", NN, ᒦᓓᒡ, ?
 milim, cause/connection, VV', ᒥᓕᒻ, ?
-mĩl{il}mĩtaw, "raccoon", N{A}VN, ᒦᓪ{ᐃᓪ}ᒦᑕᔾ, ?
 mĩlkash, "water faucet", NN, ᒦᓪᑲᔥ, ?
 mĩlneh, "riverbend, meander", NN, ᒦᓪᓀᒃ, ?
 mĩlpah{lit}, "beach", NN{N}, ᒦᓪᐸᒃ{ᓕᑦ}, ?
 Mĩl'raaum, "large sea / ocean", N+N, ᙮ᒦᓪᐧᕌᐤᒻ, ?
 milrin, "structure of logical connections", NN, ᒥᓪᕆᓐ, ?
-mĩlunim, "sea creture", NVN, ᒦᓘᓂᒻ, ?
 mĩlupih, "watermelon", NVN, ᒦᓘᐱᒃ, ?
 mĩm, "meme, {double-edged utterance}, branching word", N, ᒦᒻ, ?
 mĩrchoul, "skychariot, aircraft", NN, ᒦᕐᒍᐤᓪ, ?
@@ -697,10 +690,13 @@ Mur, "obscuration / death / expiry", N, ᙮ᒨᕐ, ?
 murbi{t/p}, "poor, destitute", NN, ᒨᕐᐱ{ᑦ/ᑉ}, ?
 murĩt, "out-breath {archaic}", VN, ᒨᕇᑦ, ?
 nahsaw, "bear", NN, ᓇᒃᓴᔾ, ?
+NaĩChet, "infinite, countless, without number", VN nai chet, ᙮ᓇᐄ᙮ᒉᑦ, ?
 naĩ'fĩres, made-up story that never happened, V+VN, ᓇᐄᐧᕖᕂᔅ, ?
 naĩhĩm, "alone, lonely", VN, ᓇᐄᑮᒻ, ?
 NaĩMur, "deathless, immortal", VN, ᙮ᓇᐄ᙮ᒨᕐ, ?
 naĩrĩm, "despectrumed/depressed", VN, ᓇᐄᕇᒻ, ?
+NaĩTah, "endless, infinite, without end", N:VV nai tah, ᙮ᓇᐃ᙮ᑕᒃ, ?
+NaĩTep, "endless, without boundary, infinite", VN nai tep, ᙮ᓇᐃ᙮ᑌᑉ, ?
 nari'chı̊f, "white, snow-white", V+N, ᓇᕆᐧᒌᐤᕝ, ?
 narĩf, "snow squall", VN, ᓇᕇᕝ, ?
 {n}arifaĩ, "snowflake", VN, {ᓇ/ᐊ}ᕆᕙᐄ, ?
@@ -736,7 +732,6 @@ NĩfNim, "despair / nightmare / horror", NN, ᙮ᓂᕝ᙮ᓂᒻ, ?
 nifpik, pumpkin, NN, ᓂᕝᐱᒃ, ?
 NifTak, "~hour {of the nighttime}", NN, ᙮ᓂᕝ᙮ᑕᒃ, ?
 nihĩm, "solidarity, *patience of the herd", VN, ᓂᑮᒻ, ?
-nihof, "safe, kept safe", VN, ᓂᑯᕝ, ?
 Ni{h}Pai, sedimentary rock, VN, ᙮ᓂ{ᒃ}᙮ᐸᐃ, ?
 nihtan, "still, ongoing", NN, ᓂᒃᑕᓐ, ?
 nilyer, "spoon, soup spoon", NN, ᓂᓪᔦᕐ, ?
@@ -960,11 +955,10 @@ rohĩrm, "bull-horns, curved horns", NN, ᕈᑮᕐᒻ, ?
 roulash, "flexible tubing", NN, ᕈᐤᓚᔥ, ?
 roumĩl, "water pipe, plumbing", NN, ᕈᐤᒦᓪ, ?
 roumĩlash, "water hose", NNN, ᕈᐤᒦᓚᔥ, ?
-Ruf, "lizard, dinosaur, large reptile", N, ᙮ᕉᕝ, ?
 RuhBiz, "wasp", NN, ᙮ᕉᒃ᙮ᐱᔅ, ?
 RuhLin, "gang in neutral/positive sense, gang of friends, squad, association for defence", NN, ᙮ᕉᒃ᙮ᓕᓐ, ?
 RuhLorm, "fort, fortress", NN, ᙮ᕉᒃ᙮ᓗᕐ{ᒻ}, ?
-Ruĩ, dragon, N, ᙮ᕉᐄ, ?
+Ruĩ, "dragon, sentient reptile", N rui, ᙮ᕉᐄ, ?
 Ruı̊foshlash, "draconequus", NNN, ᙮ᕉᐄᐤᕗᔥᓚᔥ, ?
 safitel, "writing table, office table", N'+N, ᓴᕕᑌᓪ, ?
 safle{h}bop, cardboard box, NNN, ᓴᕝᓓ{ᒃ}ᐸᑉ, ?

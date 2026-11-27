@@ -16,7 +16,7 @@ asha{/azha}, "teacher, professor :core100:", VN ash sha, ᐊᔕ, ?学
 aulcef, "ugly, unkempt, ugliness :core100:", VN aul chef, ᐋᓪᒉᕝ, ?
 aultum, "Earth pony :core100:L1:", VP aul tum, ᐋᓪᑐᒻ, 見地
 Aurin, "university, higher school :core100:", VN aur rin, ᙮ᐋᕆᓐ, ?学理
-autem, "other, different, difference :laautep:", {A/V}N au/aut tem, ᐋᑌᒻ, ?
+autem, "other, different, difference :laautep:beng:qopp:", {A/V}N au/aut tem, ᐋᑌᒻ, ?
 ayife'hnym, "employee, assistant :core100:", VV+N ayi fe (hin+)nim, ᐊᔨᕓᐧᑭᓂᒻ, ?
 Bei/Pei, "light, white, flame, illumination :laautep:", N pei, ᐯᐤ, ?
 Bĩr/Pir, "row, bar, beam, long heavy object, *built-up street, *building :laautep:", N pir, ᙮ᐲᕐ/᙮ᐱᕐ, ?
@@ -24,7 +24,7 @@ Bĩz, "bug, insect, fly :laautep:", N pis, ᙮ᐲᔅ, ?
 chebĩm, "frog {vestigially-opposable grasping pad on a hoof} :anatomy:core100:", NN che/chet/cheb bim, ᒉᐲᒻ, ?
 Chedh, "rear half of the body :anatomy:laautep:", N chedh, ᙮ᒉᕪ, ?
 Cher, "leg :anatomy:core100:", N cher, ᙮ᒉᕐ, ?
-Chet, "hoof :anatomy:core100:", N chet, ᙮ᒉᑦ, ?
+Chet, "hoof, number :anatomy:core100:", N chet, ᙮ᒉᑦ, ?
 Chı̊f, "colour, rainbow, *arc :laautep:", N chif, ᙮ᒌᐤᕝ, 虹
 choleĩ, "wings, wing :anatomy:core100:", N{/V}:VN cho lei, ᒍᓓᐤ, ?集羽
 chorı̊ma, "pegasus pony, gatherer of dreams :core100:L1:", VNC cho ri/rim ‹ma› {likely from Chinese 馬 mǎ}, ᒍᕇᐤᒪ, 集唱
@@ -41,8 +41,8 @@ fĩlaĩ, "easy :core100:", VA fi/?fil lai, ᕖᓚᐄ, ?
 Fĩm, "friendship, friend :core100:L1:", N fim, ᙮ᕖᒻ, 友
 fĩmi, "friend {term of address} :laautep:", N' fim', ᕖᒥ, ?
 FĩmRĩm, "harmony :core100:", NN fim rim, ᙮ᕖᒻ᙮ᕇᒻ, 友唱
-findoh, "difficult, hard to carry or accomplish physically, {pidgin: hard to handle physically -> tərdoh, hard intellectually -> tefdoh} :core100:", VN fin toh, ᕕᓐᑐᒃ, ?
-Fĩr, "branch {of time}, tree {of time, of stories}, tree :laautep:", N fir, ᙮ᕖᕐ, {枝/木}
+findoh, "difficult, hard to carry or accomplish physically, {pidgin: tərdoh -> hard to handle physically, tefdoh -> hard intellectually} :core100:", VN fin toh, ᕕᓐᑐᒃ, ?
+Fĩr, "branch {of time}, tree {of time, of stories}, tree, {pidgin: lufĩr -> tree} :laautep:", N fir, ᙮ᕖᕐ, {枝/木}
 hekonim, "scientist, wizard, {archaic} sensible hnym :core100:", (V)N (heko-) nim, ᑫᑯᓂᒻ, 学马
 Hĩm, "herd, herd-tie, herd-mate, group, community, company, society :laautep:", N him, ᙮ᑮᒻ, ?
 hı̊quae, "alicorn pony, herder of the three :augury:", Vn hi quae, ᑮᐤᐧᕾ, 測三
@@ -68,12 +68,11 @@ lautaf'hnym, "farmer :core100:", AV+(N) lau taf (hnym), ᓛᑕᕝᐧᑭᓂᒻ, ?
 leĩkien, "tomorrow :core100:beng:op:", V(V) lei (kien), ᓓᐤᑭᐁᓐ, ?
 Lis, "new :laautep:", A lis, ᙮ᓕᔅ, ?
 Liw, "chest, stomach, lower-front part of the body, {pidgin: barrel -> feĩliw} :anatomy:laautep:", N liw, ᙮ᓕᔾ, ?
-Lo{/Lu}, "moon, moonlight :augury:", N lo, ᙮ᓗ{/ᓘ}, 月
+Lo{/Lu}, "moon, moonlight :laautep:augury:", N lo, ᙮ᓗ{/ᓘ}, 月
 Lof, "hill, bump :laautep:", N lof, ᙮ᓗᕝ, ?
 LoTen, "month, moon :core100:", NN lo ten, ᙮ᓗ᙮ᑌᓐ, ?
 luchı̊f, "green, life-green, plant-green colour :laautep:", VN lu chif, ᓘᒌᐤᕝ, ?
 lunim, "living creature, animal :core100:", VN lu nim, ᓘᓂᒻ, ?
-lusai, "plant, herb, vegetable :laautep:", VN lu sai, ᓘᓴᐃ, ?
 Mar, "stallion :laautep:", N mar, ᙮ᒪᕐ, 男
 mĩchı̊f, "blue, water-blue, sky-blue colour :laautep:", NN mi{/mil} chif, ᒦᒌᐤᕝ, ?
 Mĩf, "magic :core100:", N mif, ᙮ᒦᕝ, 法
@@ -81,7 +80,7 @@ mĩfinim, "magician, mage :core100:", N'N mif nim, ᒦᕕᓂᒻ, 法马
 mĩl, "water :core100:", N mil, ᙮ᒦᓪ, ?
 Mĩl, "sea, lake, natural water :laautep:", N mil, ᙮ᒦᓪ, ?
 Mĩn, "mare :laautep:", N min, ᙮ᒥᓐ, 女
-Mĩr/Mı̊r, "atmosphere, weather, sky :laautep:", N mir, ᙮ᒦᕐ, 天
+Mĩr/Mı̊r, "atmosphere, weather, sky, air :laautep:", N mir, ᙮ᒦᕐ, 天
 Mit, "production, action, work, business :laautep:", N mit, ᙮ᒥᑦ, ?
 mitfe'hnym, "merchant {polite} :core100:", NV+(N) mit fe (hnym), ᒦᑦᕓᐧᑭᓂᒻ, ?
 Nah, "strong, powerful, *dependable :laautep:", A/N nah, ᙮ᓇᒃ, ?
@@ -113,9 +112,10 @@ Rĩf, "freedom :augury:", N rif, ᙮ᕇᕝ, 活
 Rĩm, "vibe, harmony, language :core100:L1:", N rim, ᙮ᕇᒻ, 唱
 Rin, "logic, reason :core100:", N rin, ᙮ᕆᓐ, 理
 roun, "round of days, week {NB duration unspecified/indeterminate} :core100:", N ron, ᕈᐤᓐ, ?
+Ruf, "reptile, large reptile, dinosaur, {pidgin: ilruf -> lizard, Ruĩ -> dragon, sentient reptile} :laautep:", N ruf, ᙮ᕉᕝ, ?
 ruhĩr'hnym, "guardian, police officer, town guard :core100:", VV+(N) ruh hir (hnym), ᕉᑮᕐᐧᑭᓂᒻ, ?
 Saf, "sheet, paper, leaf, flat object :laautep:", N saf, ᙮ᓴᕝ, ?
-Sai, "grass, herb, plant :laautep:", N sai, ᙮ᓴᐃ, 草
+Sai, "grass, herb, plant, {pidgin: lusai -> plant, sainin -> vegetable} :laautep:", N sai, ᙮ᓴᐃ, 草
 sĩfit, "songbird, bird :laautep:", N sif fit, ᓰᕕᑦ, ?
 siliw, "stomach :anatomy:core100:", AN sil{/si} liw, ᓯᓕᔾ, ?
 So, "love, attachment, affection, preference :laautep:", N so, ᙮ᓱ, ?
@@ -123,7 +123,7 @@ Tai, "sun, sunlight, light :laautep:", N tai, ᙮ᑕᐃ, 日
 TaiDen, "year {by solar precession} :core100:", NN tai ten, ᙮ᑕᐃ᙮ᑌᓐ, ?
 Taikien, "today :core100:", N(N) tai (kien), ᙮ᑕᐃᑭᐁᓐ, ?
 Tal, "home, building, structure, indoor space, room :laautep:", N tal, ᙮ᑕᓪ, ?
-Tau, "truth, good, right :core100:", N tau, ᙮ᑖ, 真
+Tau, "truth, good, right, simplicity, innocence :core100:", N tau, ᙮ᑖ, 真
 Tef, "head :anatomy:core100:", N tef, ᙮ᑌᕝ, ?
 Tei, "true Self, oversoul :core100:", N tei, ᙮ᑌᐤ, {吾/星}
 Teif, "face :anatomy:laautep:", N tef~tei, ᙮ᑌᐤᕝ, ?

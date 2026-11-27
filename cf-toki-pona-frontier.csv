@@ -1,45 +1,45 @@
-TokiPona + EngRĩm, TokiPona'quchı̊f (an = marks wordlist placement), RimSyl-frontier, KinSyl
+TokiPona + EngRĩm, TokiPona'quchı̊f (= marks wordlist placement), RimSyl-frontier, KinSyl
 "a (emotional interjection, emphasis or confirmation)", particle (=A), "ya~, di-", "ᔭ~, ᑎ-"
-"akesi (lizard, reptile)", N (?need+A+?), "Ruf, {ilruf}", "᙮ᕉᕝ, {ᐃᓪᕉᕝ}"
-"ala (nothing)", N (=A), "Naĩ, {naĩni}", "᙮ᓇᐄ, {ᓇᐄᓂ}"
+"akesi (lizard, reptile)", N (=A+B), "Ruf, {ilruf}", "᙮ᕉᕝ, {ᐃᓪᕉᕝ}"
+"ala (nothing)", N (=A+B), "Naĩ, {naĩni}", "᙮ᓇᐄ, {ᓇᐄᓂ}"
 "ala (not, no, empty)", N (=A), "Naĩ, neĩ-, Mun", "᙮ᓇᐄ, ᓀᐤ-, ᙮ᒨᓐ"
-"ala (zero)", Num (=A+B +?need fĩ-), "Mun, {naĩfĩ}", "᙮ᒨᓐ, {ᓇᐄᕖ}"
+"ala (zero)", Num (=A+B), "Mun, {naĩfĩ}", "᙮ᒨᓐ, {ᓇᐄᕖ}"
 "alasa (to hunt, to gather)", V (?need+A), "cho-, {hun-}", "ᒍ-, {ᑰᓐ-}"
 "alasa (to search, to look for)", V (?need+A), hun-, ᑰᓐ-
 "alasa (to try, to try doing something)", Vp (?need+A), -do-, -ᑐ-
 "ale/ali (everything, universe)", N (=A), Raaum, ᙮ᕌᐤᒻ
 "ale/ali (every, all, abundant)", A (=A+C), "raĩ-, au-, {Aau-, Raau-}", "ᕋᐄ-, ᐋ-, {᙮ᐋᐤ-, ᙮ᕌᐤ-}"
-"ale/ali (all/infinite, 100)", Num (=A+?), "Rau-/Raau-, {NaĩChet, NaĩTah, NaiTep, fĩf'khĩm'yi}", "᙮ᕌ-/᙮ᕌᐤ-, {᙮ᓇᐄ᙮ᒉᑦ-, ᙮ᓇᐄ᙮ᑕᒃ-, ᙮ᓇᐄ᙮ᑌᑉ-, ᕖᕝᐧᑮᒻᐧᔨ}"
+"ale/ali (all/infinite, 100)", Num (=A+C), "Rau-/Raau-, {NaĩChet, NaĩTah, NaĩTep, fĩf'khĩm'yi}", "᙮ᕌ-/᙮ᕌᐤ-, {᙮ᓇᐄ᙮ᒉᑦ-, ᙮ᓇᐄ᙮ᑕᒃ-, ᙮ᓇᐄ᙮ᑌᑉ-, ᕖᕝᐧᑮᒻᐧᔨ}"
 "anpa (lower part)", N (=A), "Ur, urtem, urtet", "᙮ᐆᕐ, ᐆᕐᑌᒻ, ᐆᕐᑌᑦ"
 "anpa (bowing down, downward, lowly, humble, dependent)", A (=A+?), "urtem, {urtechi-, urta'yan, urteret-, lincheh}", "ᐆᕐᑌᒻ, {ᐆᕐᑌᒋ-, ᐆᕐᑕᐧᔭᓐ, ᐆᕐᑌᕂᑦ-, ᓕᓐᒉᒃ}"
 "anpa (to bow down)", V (?B +?need ret-), "urteret-, {urtechir-}", "ᐆᕐᑌᕂᑦ-, {ᐆᕐᑌᒋᕐ-}"
-"anpa (to conquer, defeat)", V (?B), urtemi-, ᐆᕐᑌᒥ-
+"anpa (to conquer, defeat)", V (=B), urtemi-, ᐆᕐᑌᒥ-
 "ante (difference, change, version)", N (=A+?), "autem, {autemit, auteih}", "ᐋᑌᒻ, {ᐋᑌᒥᑦ, ᐋᑌᐃᒃ}"
-"ante (different, other, change)", A (?A+?), "aufĩ-, {aute-, autemi-, autemit}", "ᐋᕖ-, {ᐋᑌ-, ᐋᑌᒥ-, ᐋᑌᒥᑦ}"
-"ante (to change)", V (?B), autemi-, ᐋᑌᒥ-
-"anu (or)", particle (=A+?), "ul, {che'ul}", "ᐆᓪ, {ᒉᐧᐆᓪ}"
-"awen (stability, safety, wait)", N (=A+?), "nih, {Lĩm, nihof, laaunih}", "᙮ᓂᒃ, {᙮ᓖᒻ, ᓂᑯᕝ, ᓛᐤᓂᒃ}"
+"ante (different, other, change)", A (=A+B), "aufĩ-, {aute-, autemi-, autemit}", "ᐋᕖ-, {ᐋᑌ-, ᐋᑌᒥ-, ᐋᑌᒥᑦ}"
+"ante (to change)", V (=B), autemi-, ᐋᑌᒥ-
+"anu (or)", particle (=A+B), "ul, {che'ul}", "ᐆᓪ, {ᒉᐧᐆᓪ}"
+"awen (stability, safety, wait)", N (=A+B), "nih, {Lĩm, nihof, laaunih}", "᙮ᓂᒃ, {᙮ᓖᒻ, ᓂᑯᕝ, ᓛᐤᓂᒃ}"
 "awen (kept, safe, enduring, resilient, waiting, staying)", A (=A+?), "nih-, {Kof, kofi-, kofin-, nihof, laaunih}", "ᓂᒃ-, {᙮ᑯᕝ, ᑯᕕ-, ᑯᕕᓐ-, ᓂᑯᕝ, ᓛᐤᓂᒃ}"
 "awen (keep, stay, endure, protect)", V (=A+?), "fin-, nih-, {laaunih, kofin-}", "ᕕᓐ-, ᓂᒃ-, {ᓛᐤᓂᒃ, ᑯᕕᓐ-}"
-"awen (continue doing something)", Vp (?B), "yimi-, remi-", "ᔨᒥ-, ᕂᒥ-"
+"awen (continue doing something)", Vp (=B+C), "yimi-, {remi-}", "ᔨᒥ-, {ᕂᒥ-}"
 "e (specifies an object)", particle (=A), er-, ᐁᕐ-
-"en (combines subjects)", particle (=A+?), "-che-, {che'li}", "-ᒉ-, {ᒉᐧᓕ}"
-"epiku (epic, awesome)", A (=A+?), "artsel, {Tsel}", "ᐊᕐᒉᓪ, {᙮ᒉᓪ}"
-"esun (trade, transaction, exchange)", N (?B+?), "alumit, {reker-}", "ᐋᓘᒥᑦ, {ᕂᑫᕐ-}"
+"en (combines subjects)", particle (=A+B), "-che-, {che'li}", "-ᒉ-, {ᒉᐧᓕ}"
+"epiku (epic, awesome)", A (=A+?C), "artsel, {Tsel}", "ᐊᕐᒉᓪ, {᙮ᒉᓪ}"
+"esun (trade, transaction, exchange)", N (?B+?), "alumit, {reker-, aluker-}", "ᐋᓘᒥᑦ, {ᕂᑫᕐ-, ?}"
 "esun (trade/exchange-related, commercial)", A (?B+?), "alumit, {mitli-, mitfe-}", "ᐊᓘᒥᑦ, {ᒥᑦᓕ-, ᒥᑦᕓ-}"
 "esun (to trade, to exchange)", V (?need+A+?), "alu-, {reker-}", "ᐊᓘ-, {ᕂᑫᕐ-}"
 "ijo (thing, object, matter)", A (=A+A), "Nin, {Nim}", "᙮ᓂᓐ, {᙮ᓂᒻ}"
 "ijo (material, physical)", A (=B+? +?need -li), "ninli-, {ninat}", "ᓂᓇᑦ, {ᓂᓐᓕ-}"
-"ike (evil)", N (=A), Kor, ᙮ᑯᕐ
+"ike (evil)", N (=A+?), "Kor, {NirKor, RinKor}", "᙮ᑯᕐ, {᙮ᓂᕐ᙮ᑯᕐ, ᙮ᕆᓐ᙮ᑯᕐ}"
 "ike (bad, evil, complex, unnecessary)", N (=A+?), "Kor, {...}", "᙮ᑯᕐ, {...}"
-"ike (to make something worse)", N (?B), kormi-, ᑯᕐᒥ-
+"ike (to make something worse)", N (=B), kormi-, ᑯᕐᒥ-
 "ilo (tool, machine, device)", N (=A+?), "Yer, {Ye, yechet}", "᙮ᔦᕐ, {᙮ᔦ, ᔦᒉᑦ}"
 "ilo (useful, electronic, metallic)", A (?B+?), "yerfe-, yerin, {Kel}", "ᔦᕐᕓ-, ᔦᕆᓐ, {᙮ᑫᓪ}"
 "insa (insides, contents, center, stomach)", N (=A+?), "ostet, {os-, oste-, osfi-, Ther, siliw}", "ᐅᔅᑌᑦ, {ᐅᔅ-, ᐅᔅᑌ-, ᐅᔅᕕ-, ᙮ᕞᕐ, ᓯᓕᔾ}"
 "insa (central, inside, between)", N (?need+A+?), "Hit, {os-, ostep}", "᙮ᑭᑦ, {ᐅᔅ-, ᐅᔅᑌᑉ}"
 "jaki (dirt, waste)", N (?need+A+?), "Hur, {hurcef, furihur}", "ᑰᕐ, {ᑰᕐᒉᕝ, ᕘᕆᑰᕐ}"
 "jaki (dirty, disgusting, toxic, unclean, unsanitary)", A (?need+A+?), "furi-, {korĩm, Feh, felkets, kelkets, cefi-, felcef}", "ᕘᕆ-, {ᑯᕇᒻ, ᙮ᕓᒃ, ᕓᓪᑫᒡ, ᑫᓪᑫᒡ, ᒉᕕ-, ᕓᓪᒉᕝ}"
-"jaki (to make something dirty)", V (?need+B), hurcefĩ-, ᑰᕐᒉᕖ-
+"jaki (to make something dirty)", V (?need+B), "hurmi-, {hurcefĩ-}", "ᑰᕐᒥ-, {ᑰᕐᒉᕖ-}"
 "jan (person, people, humanity, somebody)", N (=A+A), "Nim, {hnym}", "᙮ᓂᒻ, {ᑭᓂᒻ}"
 "jan (human-like, personal)", A (=B+? +?need -li), "Nimli, {hnymli, ihnymli, te{hnym/nim}li}", "᙮ᓂᒻᓕ, {ᑭᓂᒻᓕ, ᐃᕝᓂᒻᓕ/ᐃᑭᓂᒻᓕ, ᑌ{ᑭ}ᓂᒻᓕ}"
 "jasima (mirror, reflection, echo)", N (?need+A+?), "Tsiw, {aultsiw, rĩtsiw}", "᙮ᒋᔾ, {ᐋᓪᒋᔾ, ᕇᒋᔾ}"
@@ -49,51 +49,51 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (an = marks wordlist placement), RimSyl-f
 "jelo (to color something yellow)", V (=B +?need shi-), laĩchı̊shi-, ᓚᐄᒌᐤᔑ-
 "jo (possessions, property)", N (=B+?), "finin, {ternin, termit}", "ᕕᓂᓐ, {ᑌᕐᓂᓐ, ᑌᕐᒥᑦ}"
 "jo (to have/carry/contain/hold)", V (=A+?), "ute-, {osfin-, terfin-, fin-}", "ᐆᑌ-, {ᐅᔅᕕᓐ-, ᑌᕐᕕᓐ-, ᕕᓐ-}"
-"kala (fish, marine animal, sea creature)", N, "plets, {bilets, mĩlets, mĩlunim}", "ᑉᓓᒡ, {ᐱᓓᒡ, ᒦᓓᒡ, ᒦᓘᓂᒻ}"
+"kala (fish, marine animal, sea creature)", N (=A,B+?), "plets, mĩlunim, {bilets/bĩlefs, mĩlets}", "ᑉᓓᒡ, ᒦᓘᓂᒻ {ᐱᓓᒡ/ᐲᓓᒡ, ᒦᓓᒡ}"
 "kalama (sound, noise)", N, "Rĩm, Luth", "᙮ᕇᒻ, ᙮ᓘᕪ"
 "kalama (loud, noisy, sound-making)", A, ..., ...
 "kalama (make noise, recite, play an instrument)", V, ..., ...
 "kama (event, arrival)", N, "ani-, {anirem}", "ᐊᓂ-, {ᐊᓂᕂᒻ}"
 "kama (arriving, coming, future, summoned)", A, "ani-, are-, {...}", ...
 "kama (to become, to be in the process of doing something, to manage to, to succeed in)", Vp, "ani-, femi-, {...}", ...
-"kasi (plant, grass, herb, leaf)", N, "lusai, {Sai, lufĩr, lu}", "ᓘᓴᐃ, {᙮ᓴᐃ, ᓘᕖᕐ, ᓘ}"
-"ken (ability, possibility, right, liberty)", N, "fe, fete-, fetem", "ᕓ, ᕓᑌ-, ᕓᑌᒻ"
-"ken (able, possible)", A, fe, ᕓ
+"kasi (plant, grass, herb, leaf)", N (=A,B+?), "Sai, lusai, lufĩr, {lu}", "᙮ᓴᐃ, ᓘᓴᐃ, {ᓘᕖᕐ, ᓘ}"
+"ken (ability, possibility, right, liberty)", N, "fe, fete-, fetem, {Rĩf}", "ᕓ, ᕓᑌ-, ᕓᑌᒻ, {ᕇᕝ}"
+"ken (able, possible)", A (=A), fe, ᕓ
 "ken (can do something, may do something)", Vp, "fe-, femi-", "ᕓ-, ᕓᒥ-"
 "kepeken (use, practice)", N, Mif, ᙮ᒥᕝ
 "kepeken (to use something)", N, mifi-, ᒥᕕ-
-"kepeken (do something using, with the help of)", Pr, mifin-, ᒥᕕᓐ-
-"kijetesantakalu (raccoon or other musteloid)", N, mĩl'ilmĩtaw, ᒦᓪᐧᐃᓪᒦᑕᔾ
-"kili (fruit, vegetable, mushroom)", N, "lupih, {Pih}", "ᓘᐱᒃ, {᙮ᐱᓐ}"
-"kin (very, really, also)", particle, "yi, {yile, -che}", "ᔨ, {ᔨᓓ, -ᒉ}"
-"kipisi (to cut, to divide)", V, "tah-, {takaf-, takash-}", "ᑕᒃ-, {ᑕᑲᕝ-, ᑕᑲᔥ-}"
+"kepeken (do something using, with the help of)", Pr (=A +?dupe in C), mifin-, ᒥᕕᓐ-
+"kijetesantakalu (raccoon or other musteloid)", N (=B), mĩl'ilmĩtaw, ᒦᓪᐧᐃᓪᒦᑕᔾ
+"kili (fruit, vegetable, mushroom)", N (=A,B+?), "Pih, lupih, {lusai, sainin, ...}", "᙮ᐱᓐ, ᓘᐱᒃ, {...}"
+"kin (very, really, also)", particle (=A+B), "yi, {yile, -che}", "ᔨ, {ᔨᓓ, -ᒉ}"
+"kipisi (to cut, to divide)", V (?need+A+?), "tah-/tak-, {takaf-, takash-}", "ᑕᒃ-, {ᑕᑲᕝ-, ᑕᑲᔥ-}"
 "kiwen (hard object, metal, stone, solid)", N, "Kep, ??Ket, {Kel, Pai, linin}", "᙮ᑫᑉ, ??᙮ᑫᑦ, {᙮ᑫᓪ, ᙮ᐸᐃ, ᓕᓂᓐ}"
 "kiwen (hard, metallic, solid)", N, "Kedh, {keli-, kelĩm, kedhlĩm}", "᙮ᑫᕪ, {ᑫᓕ-, ᑫᓖᒻ, ᑫᕪᓖᒻ}"
 "ko (powder, clay, paste, semi-solid)", N, "Pĩf, Bĩf, Mol, {molĩm}", "᙮ᐲᕝ, ᙮ᐲᕝ, ᙮ᒧᓪ, {ᒧᓖᒻ}"
-"kokosila [to decline to speak an auxlang]", V, neĩ'alurĩ-, ᓀᐤᐧᐊᓘᕇ-
-"kon (air, essence, spirit, gas)", V, "mĩr, {Rĩth}", "ᒦᕐ, {᙮ᕇᕪ}"
-"ku [official dictionary for auxlang]", N, ya'‹ku›fĩc'na'‹toki'pona›, ᔭᐧ‹ᑰ›ᕖᒃᐧᓇᐧ‹ᑐᑭᐧᐳᓇ›
-"ku [study official dictionary for auxlang]", V, aurĩshi'er'‹lipu'ku›, ᐋᕇᔑᐧᐁᕐᐧ‹ᓕᐴᐧᑰ›
-"kule (colour, gender)", N, "Chı̊f, {...}", "᙮ᒌᐤᕝ, {...}"
+"kokosila [to decline to speak an auxlang]", V (=none), neĩ'alurĩ-, ᓀᐤᐧᐊᓘᕇ-
+"kon (air, essence, spirit, gas)", V (=A,?+?), "mĩr, {Rĩth}", "ᒦᕐ, {᙮ᕇᕪ}"
+"ku [official dictionary for auxlang]", N (=none), ya'‹ku›fĩc'na'‹toki'pona›, ᔭᐧ‹ᑰ›ᕖᒃᐧᓇᐧ‹ᑐᑭᐧᐳᓇ›
+"ku [study official dictionary for auxlang]", V (=none), aurĩshi'er'‹lipu'ku›, ᐋᕇᔑᐧᐁᕐᐧ‹ᓕᐴᐧᑰ›
+"kule (colour, gender)", N (=A+?), "Chı̊f, {...}", "᙮ᒌᐤᕝ, {...}"
 "kule (colourful, painted)", A, chı̊shi-, ᒌᐤᔑ-
 "kule (to paint something a colour)", V, chı̊shi-, ᒌᐤᔑ-
-"kulupu (group, community, company, society, nation, tribe)", N, "Hĩm, {hĩrrh}", "᙮ᑮᒻ, {ᑮᕐ}"
-"kulupu (communal, social)", A, "Hĩmli, {hĩriw}", "᙮ᑮᒻᓕ, {ᑮᕆᔾ}"
-"kute (ear, hearing)", N, "Riw, {Tiw}", "᙮ᕆᔾ, {᙮ᑎᔾ}"
+"kulupu (group, community, company, society, nation, tribe)", N (=A), "Hĩm, hĩrrh", "᙮ᑮᒻ, ᑮᕐ/ᑮᕐᕐ"
+"kulupu (communal, social)", A (?B+?), "Hĩmli, {hĩriw}", "᙮ᑮᒻᓕ, {ᑮᕆᔾ}"
+"kute (ear, hearing)", N (?A+?), "Riw, {Tiw}", "᙮ᕆᔾ, {᙮ᑎᔾ}"
 "kute (sounding like something)", A, tiwli-, ᑎᔾᓕ-
-"kute (to hear, to listen, to obey)", V, "aur-, {fĩ-, afĩ-}", "ᐋᕐ-, {ᕖ-, ᐋᕖ-}"
-"la (if/when, {particle introducing context})", particle, -d/-id, ~ᑦ/~ᐃᑦ
+"kute (to hear, to listen, to obey)", V (=A+?), "aur-, fĩ-, {afĩ-}", "ᐋᕐ-, {ᕖ-, ᐊᕖ-}"
+"la (if/when, {particle introducing context})", particle (=A), -d/-id, ~ᑦ/~ᐃᑦ
 "lanpan (to get, to take, to steal)", V, "rek-, {rekh-, ter-, korekh-}", "ᕂᒃ-, {ᕂᒃ/ᕂᒃᒃ-, ᑌᕐ-, ᑯᕂᒃ-}"
 "lape (sleep, rest)", N, "Nĩm, nip-, {silĩm}", "᙮ᓃᒻ, ᓂᑉ, {ᓯᓖᒻ}"
 "lape (sleeping, restful)", A, ..., ...
 "lape (to sleep, to rest)", V, ..., ...
-"laso (the colour blue/green and its shades)", N/A, "luchı̊f, mĩchı̊f", "ᓘᒌᐤᕝ, ᒦᒌᐤᕝ"
-"laso (to colour something blue/green)", V, "luchı̊shi-, mĩchı̊shi-", "ᓘᒌᐤᔑ-, ᒦᒌᐤᔑ-"
-"lawa (head, mind)", N, "Tef, {...}", "᙮ᑌᕝ, {...}"
+"laso (the colour blue/green and its shades)", N/A, "mĩchı̊f, luchı̊f", "ᒦᒌᐤᕝ, ᓘᒌᐤᕝ"
+"laso (to colour something blue/green)", V, "mĩchı̊shi-, luchı̊shi-", "ᒦᒌᐤᔑ-, ᓘᒌᐤᔑ-"
+"lawa (head, mind)", N (=A+?), "Tef, {...}", "᙮ᑌᕝ, {...}"
 "lawa (main, primary, controlling, ruling)", A, ..., ...
 "lawa (to head, to control, to direct, to guide, to lead, to own, to rule)", V, "hĩr-, ...", ...
 "leko (square, block, stairs)", N, "Bots, {...}", "᙮ᐳᒡ, ..."
-"len (cloth, clothes, fabric, layer of privacy)", N, Laf, ᙮ᓚᕝ
+"len (cloth, clothes, fabric, layer of privacy)", N (=A+?), "Laf, ...", "᙮ᓚᕝ, ..."
 "len (clothed, made of cloth/fabric)", A, ..., ...
 "len (to clothe, to provide a layer of privacy)", V, ..., ...
 "lete (cold)", N, "Ari, {arim, arin}", "᙮ᐊᕆ, {ᐊᕆᒻ, ᐊᕆᓐ}"
@@ -112,15 +112,15 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (an = marks wordlist placement), RimSyl-f
 "lon (real, true, present, existing)", A, "usni-, ...", "ᐆᔅᓂ-, ..."
 "lon (is true, exists)", V, ..., ...
 "lon (in, at, on)", Pr, "a/an-, ya-, {os-, osfi-, ante-, anta-}", "ᐊ/ᐊᓐ-, ᔭ-, {ᐅᔅ-, ᐅᔅᕕ-, ᐊᓐᑌ-, ᐊᓐᑕ-}"
-"luka ({hoof}, {hand, arm})", N, "{Chet}, {terchifĩr, techer}", "{᙮ᒉᑦ}, {ᑌᕐᒋᕖᕐ, ᑌᒉᕐ}"
+"luka ({hoof}, {hand, arm})", N (=A+?), "{Chet}, {terchifĩr, techer}", "{᙮ᒉᑦ}, {ᑌᕐᒋᕖᕐ, ᑌᒉᕐ}"
 "luka (five)", Num, leĩ, ᓓᐤ
 "lukin (eye, vision)", N, "aultei, {auliw}", "ᐋᓪᑌᐤ, {ᐋᓕᔾ}"
 "lukin (looking like something, visual)", A, "aulmi-, {auli-}", "ᐋᓪᒥ-, {ᐋᓕ-}"
 "lukin (to look, to see, to read)", V, "aul-, {auli-, aulfĩ-, aul'a-, rĩshi-}", "ᐋᓪ-, {ᐋᓕ-, ᐋᓪᕖ-, ᐋᓪᐧᐊ-, ᕇᔑ-}"
-"lukin (to seek to do something)", Vp, mido-, ᒥᑐ-
+"lukin (to seek to do something)", Vp (?B), mido-, ᒥᑐ-
 "lupa (hole, door, orifice, window)", N, "Lah, {...}", "᙮ᓚᒃ, {...}"
 "ma (earth, land, outdoors, territory, country)", N, "Laaum, ...", "᙮ᓛᐤᒻ, ..."
-"mama (parent, ancestor, creator, origin, caretaker)", N, "mama, yaya, {usmĩn, usmar, usnim}", "ᒪᒪ, ᔭᔭ, {ᐆᔅᒦᓐ, ᐆᔅᒪᕐ, ᐆᔅᓂᒻ}"
+"mama (parent, ancestor, creator, origin, caretaker)", N (=A+?), "{usmĩn, usmar, usnim}, {mama, yaya}, ...", "{ᐆᔅᒦᓐ, ᐆᔅᒪᕐ, ᐆᔅᓂᒻ}, {ᒪᒪ, ᔭᔭ}, ..."
 "mama (to create, to parent, to take care of)", V, ..., ...
 "mani (money, large domesticated animal)", N, "bit, {au'lunim, Roh}", "ᐱᑦ, {ᐋᐧᓘᓂᒻ, ᙮ᕈᒃ}"
 "mani (wealthy)", A, aubit, ᐋᐱᑦ
@@ -128,33 +128,33 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (an = marks wordlist placement), RimSyl-f
 "meli (feminine)", A, mĩnih, ᒦᓂᒃ
 "meso (middle, centre)", N, Hit, ᙮ᑭᑦ
 "meso (average, moderate, mediocre)", A, "Me-, {mehit, ilmehit, hitTau}", "᙮ᒣ-, {ᒣᑭᑦ, ᐃᓪᒣᑭᑦ, ᑭᑦ᙮ᑖ}"
-"mi (I, me, we, us)", N, te{/teir}, ᑌ{/ᑌᐃᕐ}
-"mi (my, our)", A, teir{/te}, ᑌᐃᕐ{/ᑌ}
-"mije (man, male, husband)", N, Mar, ᙮ᒪᕐ
-"mije (masculine)", A, marih, ᒪᕆᒃ
+"mi (I, me, we, us)", N (=A), te{/teir}, ᑌ{/ᑌᐃᕐ}
+"mi (my, our)", A (=A'), teir{/te}, ᑌᐃᕐ{/ᑌ}
+"mije (man, male, husband)", N (=A), Mar, ᙮ᒪᕐ
+"mije (masculine)", A, marih/?marin, ᒪᕆᒃ
 "misikeke (medicine, cure)", N, ..., ...
 "misikeke (medicinal)", A, ..., ...
 "misikeke (to cure)", V, "hen-, {nohenmi-}", "ᑫᓐ-, {ᓄᑫᓐᒥ-}"
 "moku (food)", N, "Kaf, {Nem}", "᙮ᑲᕝ, {᙮ᓀᒻ}"
 "moku (edible, of food)", A, ..., ...
-"moku (to eat, to drink, to swallow)", V, "fĩkaf-, {Kaf, Nem, qaf-, ...}", "ᕖᑲᕝ-, {᙮ᑲᕝ, ᙮ᓀᒻ, ᖃᕝ-, ...}"
+"moku (to eat, to drink, to swallow)", V (=A+?), "fĩkaf-, Kaf, Nem, {qaf-, dowkaf-, downem-}", "ᕖᑲᕝ-, ᙮ᑲᕝ, ᙮ᓀᒻ, {ᖃᕝ-, ?, ?}"
 "moli (death)", N, Mur, ᙮ᒨ
 "moli (dead, dying)", A, ..., ...
 "moli (to kill)", V, ..., ...
-"monsi (back, behind, rear, butt)", N, "urtep, chedh, {arnoh}", "ᐆᕐᑌᑉ, ᙮ᒉᕪ, {ᐊᕐᓄᒃ}"
+"monsi (back, behind, rear, butt)", N (=A+?), "urtep, Chedh, {arnoh}", "ᐆᕐᑌᑉ, ᙮ᒉᕪ, {ᐊᕐᓄᒃ}"
 "monsuta (fear, monster)", N, ..., ...
 "monsuta (scary, monstrous)", A, ..., ...
 "monsuta (to scare, to be afraid of, to turn into a monster)", V, ..., ...
-"mu (animal sound)", particle, "mu~, {mĩa~, buf!}", "ᒨ~, {ᒦᐊ-, ᐴᕝ~}"
-"mun (moon, star, night sky object)", N, "Lo, {Sei}", "᙮ᓗ, {᙮ᓭᐤ}"
-"mun (lunar, stellar)", A, ..., ...
-"musi (game, art)", N, ..., ...
+"mu (animal sound)", particle (=A+?), "mu~, {mĩa~, buf!}", "ᒨ~, {ᒦᐊ-, ᐴᕝ~}"
+"mun (moon, star, night sky object)", N (=A+?), "Lo, {Sei}", "᙮ᓗ, {᙮ᓭᐤ}"
+"mun (lunar, stellar)", A (=A+?), "Lo, {Sei}", "᙮ᓗ, {᙮ᓭᐤ}"
+"musi (game, art)", N, "laĩdorĩt, {FeĩMit}", "?, {?}"
 "musi (entertaining, artistic, amusing)", A, ..., ...
 "musi (to amuse, to play, to have fun)", V, "laĩdo-, ...", "ᓚᐄᑐ-, ..."
 "mute (quantity)", N, "Chet, {rĩchet, fĩchet}", "᙮ᒉᑦ, {ᕇᒉᑦ, ᕖᒉᑦ}"
 "mute (many, more)", A, "Au-/Aau-, Yi-, {yile, aaufĩ, aauchet}", "᙮ᐋ/᙮ᐋᐤ, ᙮ᔩ, {ᔨᓓ, ᐋᐤᕖ, ᐋᐤᒉᑦ}"
-"mute (3)", Num, quae, ᕾ
-"*mute (4 or more)", Num, yi, ᔨ
+"mute (3)", Num (=A), quae, ᕾ
+"*mute (4 or more)", Num (=A), yi, ᔨ
 "mute (20)", Num, khĩm'yi, ᑮᒻᐧᔨ
 "n (hmm)", particle, hm{n}, ᒃᒻ{ᓐ}
 "namako (spice, addition)", N, ..., ...
@@ -186,12 +186,12 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (an = marks wordlist placement), RimSyl-f
 "pakala (broken, wrong)", A, ..., ...
 "pakala (to break, to make mistakes)", V, ..., ...
 "pakala {generic curse/swearword}", particle, ..., ...
-"pali (work, labor)", N, Mit, ᙮ᒥᑦ
+"pali (work, labor)", N (=A), Mit, ᙮ᒥᑦ
 "pali (working)", A, ..., ...
 "pali (to work, to work on, to make)", V, "mi-, {fet-, taf-, qurĩ-}", "ᒥ-, {ᕓᑦ-, ᑕᕝ-, ᖂᕇ-}"
 "palisa (long solid object, branch, stick, length)", N, "Pir, ...", "᙮ᐱᕐ, ..."
 "palisa (long)", A, ..., ...
-"pan (bread, grain, corn, rice, pizza)", N, Pam, ᙮ᐸᒻ
+"pan (bread, grain, corn, rice, pizza)", N (=A), Pam, ᙮ᐸᒻ
 "pana (given, sent, released)", A, ..., ...
 "pana (to give, to send, to emit, to release)", V, "ker-, {lauret-, eli-, ...}", "ᑫᕐ-, {ᓛᕂᑦ-, ᐁᓕ-, ...}"
 "pi {'of', particle regrouping two or more modifiers}", particle, "na-, ya-, {es-}", "ᓇ-, ᔭ-, {ᐁᔅ-}"
@@ -206,16 +206,16 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (an = marks wordlist placement), RimSyl-f
 "pini (to end, to finish, to close)", V, ..., ...
 "pini (to end/stop doing something)", Vp, ..., ...
 "pipi (insect, bug)", N, "Bis/Biz, {Pes}", "ᐱᔅ, {ᐯᔅ}"
-"poka (hip, side, nearby area)", N, "Tep, Feĩchedh, estep, {Tep}", "᙮ᑌᑉ, ᙮ᕓᐤ, ᐁᔅᑌᑉ, {᙮ᑌᑉ}"
+"poka (hip, side, nearby area)", N, "Tep, Feĩchedh, estep, {Tep}", "᙮ᑌᑉ, ᙮ᕓᐤᒉᕪ, ᐁᔅᑌᑉ, {᙮ᑌᑉ}"
 "poka (neighboring, nearby, at one's side)", A, "lautep, {este-, estelam, laute-}", "ᓛᑌᑉ, {ᐁᔅᑌ-, ᐁᔅᑌᓚᒻ, ᓛᑌ-}"
 "poki (box, container, bowl, cup, drawer)", N, "Bop, {...}", "᙮ᐳᑉ, {...}"
 "poki (to put in a box)", V, *ret'a'Bop, *ᕂᑦᐧᐊᐧ᙮ᐳᑉ
-"pona (good, simplicity)", N, "Tau, ...", "᙮ᑖ, ..."
+"pona (good, simplicity)", N (=A), "Tau, ...", "᙮ᑖ, ..."
 "pona (good, simple, friendly, peaceful)", A, ..., ...
 "pona (to improve, to fix)", V, ..., ...
-"pu [official manual for auxlang]", N, ya'‹lipu›'fĩc, ᔭᐧ‹ᓕᐴ›ᐧᕖᒃ
-"pu [as told in the official manual for auxlang]", A, ya'‹lipu›'fĩc'eli, ᔭᐧ‹ᓕᐴ›ᐧᕖᒃᐧᐁᓕ
-"pu [study the official manual for auxlang]", V, "aurĩshi'er'‹lipu›'fĩc, rĩya'‹lipu›'fĩc", "ᐋᕇᔑᐧᐁᕐᐧ‹ᓕᐴ›ᐧᕖᒃ, ᕇᔭᐧ‹ᓕᐴ›ᐧᕖᒃ"
+"pu [official manual for auxlang]", N (=none), ya'‹lipu›'fĩc, ᔭᐧ‹ᓕᐴ›ᐧᕖᒃ
+"pu [as told in the official manual for auxlang]", A (=none), ya'‹lipu›'fĩc'eli, ᔭᐧ‹ᓕᐴ›ᐧᕖᒃᐧᐁᓕ
+"pu [study the official manual for auxlang]", V (=none), "aurĩshi'er'‹lipu›'fĩc, rĩya'‹lipu›'fĩc", "ᐋᕇᔑᐧᐁᕐᐧ‹ᓕᐴ›ᐧᕖᒃ, ᕇᔭᐧ‹ᓕᐴ›ᐧᕖᒃ"
 "sama (similarity, sibling, someone's sibling)", N, ..., ...
 "sama (similar, like, sibling)", A, ..., ...
 "sama (as, like)", Pr, "-li, ...", "-li, ..."
@@ -224,7 +224,7 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (an = marks wordlist placement), RimSyl-f
 "seli (to heat)", V, pan-, ᐸᓐ-
 "selo (outer form, outer layer, shell, skin, boundary)", N, ..., ...
 "selo (outer)", A, ..., ...
-"seme (what? which? {for questions})", particle, "di-, {dini}", "ᑎ-, {ᑎᓂ}"
+"seme (what? which? {for questions})", particle (=A+?), "di-, {dini}", "ᑎ-, {ᑎᓂ}"
 "sewi (area above, top, highest part, sky, god)", N, "Ar, Tet, {TeiShi, Mĩr, armĩr, TeiNim}", "᙮ᐊᕐ, ᙮ᑌᑦ, {᙮ᑌᐤ᙮ᔑ, ᙮ᒦᕐ, ᐊᕐᒦᕐ, ᙮ᑌᐤ᙮ᓂᒻ}"
 "sewi (high, above, divine, sacred)", A, "artet, {arte-, TeiShi}", "ᐊᕐᑌᑦ, {ᐊᕐᑌ-, ᙮ᑌᐤ᙮ᔑ}"
 "sijelo (body, physical state, torso)", N, "Noh, {Nat, nohit}", "᙮ᓇᒃ, {᙮ᓇᑦ, ᓄᑭᑦ}"
@@ -249,14 +249,14 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (an = marks wordlist placement), RimSyl-f
 "sona (to know {how to do something})", Vp, "-fe-, femi-, {heko'ya-, hekofemi'ya-}", "-ᕓ-, ᕓᒥ-, {ᑫᑯᐧᔭ-, ᑫᑯᕓᒥᐧᔭ-}"
 "soweli (land mammal, animal)", N, "lunim, {Roh}", "ᓘᓂᒻ, {᙮ᕉᒃ}"
 "suli (size, greatness)", N, ..., ...
-"suli (big, heavy, tall, great, important, adult)", A, "Au, {Aau}", "᙮ᐋ, ᙮ᐋᐤ"
+"suli (big, heavy, tall, great, important, adult)", A, "au/Au, {Aau}", "ᐋ/᙮ᐋ, ᙮ᐋᐤ"
 "suli (to grow)", V, auni-, ᐋᓂ-
 "suno (sun, light, brightness, light source)", N, "Tai, {Pei}", "᙮ᑕᐃ, {᙮ᐯᐤ}"
 "suno (solar, bright)", A, ..., ...
 "suno (to light, to shine)", V, Beirĩ-, ᙮ᐯᐤᕇ-
-"supa (horizontal surface)", N, Resh, ᙮ᕂᔥ
+"supa (horizontal surface)", N (=A), Resh, ᙮ᕂᔥ
 "suwi (sweets, fragrances)", N, ..., ...
-"suwi (sweet, fragrant, cute, adorable)", A, ..., ...
+"suwi (sweet, fragrant, cute, adorable)", A, "..., Laĩ, aulaĩ", ...
 "tan (cause, reason, origin)", N, ..., ...
 "tan (original)", A, ..., ...
 "tan (to cause)", V, ..., ...
@@ -275,11 +275,11 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (an = marks wordlist placement), RimSyl-f
 "toki (speech, conversation, language)", N, "Rĩm, rĩrĩm, {MĩlRĩm, hĩrrh'rĩm}", "᙮ᕇᒻ, ᕇᕇᒻ, {᙮ᒦᓪᕇᒻ, ᑮᕐᐧᕇᒻ/ᑮᕐᕐᐧᕇᒻ}"
 "toki (verbal, conversational)", A, ..., ...
 "toki (to speak, to talk, to use language, to think)", V, "rĩ-, {qu-}", "ᕇ-, {ᖂ-}"
-"tomo (home, building, structure, indoor space, room)", N, Tal, ᙮ᑕᓪ
+"tomo (home, building, structure, indoor space, room)", N (=A), Tal, ᙮ᑕᓪ
 "tomo (indoor)", A, "osfi'Tal, {os'Tal}", "ᐅᔅᕕᐧ᙮ᑕᓪ, {ᐅᔅᐧ᙮ᑕᓪ}"
 "tonsi (non-binary person, trans person)", N, ?..., ?
 "tonsi (gender-nonconforming, trans)", A, ?..., ?
-"tu (2)", Num, ti, ᑎ
+"tu (2)", Num (=A), ti, ᑎ
 "tu (divide)", N, ..., ...
 "tu (divided)", A, tifi-, ᑎᕕ-
 "tu (to divide)", V, "tif-, {tah-}", "ᑎᕝ-, {ᑕᒃ-}"
@@ -288,16 +288,16 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (an = marks wordlist placement), RimSyl-f
 "unpa (to have sex with)", V, ?..., ?
 "uta (mouth, lips)", N, "Lap, {labish}", "᙮ᓚᑉ, {ᓚᐱᔥ}"
 "uta (oral)", A, ..., ...
-"utala (fight, battle, challenge, war)", N, ..., ...
+"utala (fight, battle, challenge, war)", N, "..., {YauMit, YauRekh, ...}", ...
 "utala (agressive, warlike)", A, "Yau, {YauKets, ...}", "᙮ᔮ, {᙮ᔮ᙮ᑫᒡ, ...}"
 "utala (to fight, to battle, to challenge)", V, "yauret-, ...", "ᔮᕂᑦ-, ..."
 "walo (the colour white and its shades)", N, "Bei, {nari'chı̊f}", "᙮ᐯᐤ, {ᓇᕆᐧᒌᐤᕝ}"
 "walo (white, bright/light)", A, Bei/Pei, ᙮ᐯᐤ
 "walo (to colour something white)", V, Beishi-, ᙮ᐯᐤᔑ-
-"wan (1)", Num, ih, ᐃᕝ
+"wan (1)", Num (=A), ih, ᐃᕝ
 "wan (part of something)", N, Kaf, ᙮ᑲᕝ
 "wan (united, married)", A, "Ih, {lĩfĩ-, liti-, litei-}", "᙮ᐃᕝ, {ᓖᕖ-, ᓕᑎ-, ᓕᑌᐤ-}"
-"wan (to unite, to marry)", V, ..., ...
+"wan (to unite, to marry)", V, "milĩfĩ-, {mi{'}litei-}", "ᒥᓖᕖ-, {ᒥ{ᐧ}ᓕᑌᐤ-}"
 "waso (bird, flying creature)", N, "Fit, {sĩfit}", "ᕕᑦ, {ᓰᕕᑦ}"
 "wawa (strength, power, energy)", N, ..., ...
 "wawa (strong, powerful, energetic)", A, "Nah, {Pau, Tes}", "᙮ᓇᒃ, {᙮ᐹ, ᙮ᑌᔅ}"
