@@ -52,6 +52,8 @@ arusmĩn, "grandmother / ancestor", PN+PN+N, ᐊᕐᐆᔅᒦᓐ, ?
 ar'yan, upwards, PN+N, ᐊᕐᐧᔭᓐ, ?
 ashaurin, "curriculum, scheme of teaching", VAN, ᐊᔥᐋᕆᓐ, ?
 ashaurĩm, "teaching, know-how to be passed on", VAN, ᐊᔥᐋᕇᒻ, ?
+ashaurmit, "homework, coursework", VVN ash aur mit, ᐊᔥᐋᕐᒥᑦ, ?
+ashdomit, "research, scientific inquiry, pedagogical research", VVN ash to mit, ᐊᔥᑐᒥᑦ, ?
 ashkor, "punishment, rehabilitation", VN, ᐊᔥᑯᕐ, ?
 ashmit, "homework, academic work", VN, ᐊᔥᒥᑦ, ?
 astau'rĩh, "consolation, cheering thought, {modern/neologism:} therapy discourse", PN+N, ᐊᔅᑖᐧᕇᒃ, ?
@@ -131,6 +133,7 @@ ayireĩ, "gathering for assistance", VN, ᐊᔨᕂᐤ, ?
 baif, nut, NN, ᐸᐃᕝ, ?
 baih, "hard, firm", N, ᐸᐃᒃ, ?
 Bar, "{TRB} shadow, shade, ashes, *remnant after fire", N, ᙮ᐸᕐ, ?
+batar, "fortress, enclosure, warehouse", NN ba/bat tar, ᐸᑕᕐ, ?
 BeiRĩm, "cheerful mood, bright mood, light, illumination", NN, ᙮ᐯᐤ᙮ᕇᒻ, ?
 beishibai, "white chalk", NVN, ᐯᐤᔑᐸᐃ, ?
 bifĩchet, "budget, account", NVN, ᐱᕖᒉᑦ, ?
@@ -153,6 +156,7 @@ CheBĩm'shi, "frogwriting, hoofwriting, scribble", NN+N, ᙮ᒉ᙮ᐲᒻᐧᔑ, 
 chechet, "count, number, *march", VN, ᒉᒉᑦ, ?
 CheChol, hoofball, NN, ᙮ᒉ᙮ᒍᓪ, ?
 CheDoh, "math problem", NN, ᙮ᒉ᙮ᑐᒃ, ?
+CheDohRin, "math problem, math puzzle", VNN che/chet toh rin, ᙮ᒉ᙮ᑐᒃ᙮ᕆᓐ, ?
 chedoih, "attempt, number of attempts", VVn che/chet do ih, ᒉᑐᐃᒃ, ?
 CheFeĩ, "age / count of autumns", NN, ᙮ᒉ᙮ᕓᐤ, ?
 CheFeĩRĩl, "birthday", VNN, ᙮ᒉ᙮ᕓᐤ᙮ᕇᓪ, ?
@@ -228,7 +232,9 @@ dheizu, "{mod. Zebrician} potion / 'possibly medicine'", N', ᕞᐤᙀ, ?酒薬
 dhipets, "hot / spicy / ache", N, ᕠᐯᒡ, ?
 dhipets'amul, "hot sauce", N+N, ᕠᐯᒡᐧᐊᒨᓪ, ?
 dohlaaun, "problem, difficult situation", VN, ᑐᒃᓛᐤᓐ, ?
+dohnit, "problem", NN doh nit, ᑐᒃᓂᑦ, ?
 dohrĩm, "difficult/heavy mood", NN, ᑐᒃᕇᒻ, ?
+dohrin, "difficulty, conundrum", NN doh rin, ᑐᒃᕆᑦ, ?
 doih, "attempt, try {when counting tries}", Vn do ih, ᑐᐃᒃ, ?
 domit, "attempt", VN do mit, ᑐᒥᑦ, ?
 dow, throat, N, ᑐᔾ, ?
@@ -244,17 +250,23 @@ enim, "expansion / increase", V', ᐁᓂᒻ, ?
 enirĩl, "increase, flourishing", VA', ᐁᓂᕇᓪ, ?
 enTauRĩam, "depropered {grammar}", PN+NV', ᐁᓐ᙮ᑖ᙮ᕇᐊᒻ, ?
 ertefĩr, "on the other hoof", (P)N (erte) fir, ᐁᕐᑌᕖᕐ, ?
+ertem, "spatial opposite, opposed side", PN er tem, ᐁᕐᑌᒻ, ?
 estefĩr, "meanwhile, at the same time", (P)N (este) fir, ᐁᔅᑌᕖᕐ, ?
 estelaaun, "around the time of, around that time", (P)N este lan', ᐁᔅᑌᓛᐤᓐ, ?
 Faĩ, "gem / gemstone", N, ᙮ᕙᐄ, ?
 FaĩBit, "gemstone {rough/uncut}", NN, ᙮ᕙᐄ᙮ᐱᑦ, ?
 faĩkash, "spout {on a teapot}, *faucet", NN, ᕙᐄᑲᔥ, ?
 FaĩLaf, "jeweled gown", NN, ᙮ᕙᐄ᙮ᓚᕝ, ?
+Faĩlah, "clear glass, transparent fabric/curtain, transparent surface", NN fai lah, ᙮ᕙᐄᓚᒃ, ?
 FaĩMĩr, "clear/empty sky, sky-blue", NN, ᙮ᕙᐄ᙮ᒦᕐ, ?
+Faĩnil, "clear liquid", NN fai nil, ᙮ᕙᐄᓂᓪ, ?
 Faĩ{Rik/Shan}, "?? gemstone {cut}", NN, ᙮ᕙᐄ{᙮ᕆᒃ/᙮ᔕᓐ}, ?
+fairin, "clear thinking, clear reasoning", NN fai rin, ᕙᐃᕆᓐ, ?
+faĩrin, "clear explanation, clear thinking, clear logic", NN fai rin, ᕙᐄᕆᓐ, ?
 Faĩtsih, "glass window, mirror, surface of a window/mirror", NN, ᙮ᕙᐄᒋᒃ, ?
 FaĩTsish, "mirror", "NN +? check vs Tsiw", ᙮ᕙᐄ᙮ᒋᔥ, ?
 faurĩm, "anger, frustration", NN, ᕚᕇᒻ, ?
+febip, "cheap, affordable {colloquial}", VN fe bip, ᕓᐱᑉ, ?
 fedoh, "risk, slight danger", VN, ᕓᑐᒃ, ?
 fefĩr, "probable", VN fe fir, ᕓᕖᕐ, ?
 fehĩm, "fair, proportionate, neighbourly", VN, ᕓᑮᒻ, ?
@@ -330,6 +342,7 @@ fĩmfĩc, friendship letter, N, ᕖᒻᕖᒃ, ?
 FĩmSo, "love between friends", NN, ᙮ᕖᒻ᙮ᓱ, ?
 FĩmTah, "cutting off a friendship, ghosting", NN, ᙮ᕖᒻ᙮ᑕᒃ, ?
 {Fĩn/Fı̊n}, "electric charge / adhesion / cloudwalking / chorı̊ma magic", N, ᙮ᕖ{ᐤ}ᓐ, ?
+finin, "possessions", VN fin/fi nin, ᕕᓂᓐ, ?
 finlah, "pocket / pouch / flap on saddlebag", VN, ᕕᓐᓚᒃ, ?
 fı̊nlĩr, thundercloud, NN, ᕖᐤᓐᓕᕐ, ?
 finoh, "saddlebag, small bag", NN, ᕕᓄᒃ, ?
@@ -360,6 +373,8 @@ Fiw, "root of a situation, precedent", N, ᙮ᕕᔾ, ?
 fosh {/hoss/hosh}, "primitive, {horse}", N, ᕗᔥ, ?
 Fur, "dirt, trash", N, ᕘᕐ, ?
 furihur, "trash, garbage", ?, ᕘᕆᑰᕐ, ?
+furoh, "pig", NN fur roh, ᕘᕈᒃ, ?
+furoh'hohĩr, "pigkeeper", NN+NN fur roh hoh hir, ᕘᕈᒃᐧᑯᑮᕐ, ?
 guhtef, "idiot, silly, dum-dum", VN, ᑰᒃᑌᕝ, ?
 hai, "hay", N, ᑲᐃ, ?
 haipĩf, "hayseed", NN, ᑲᐃᐲᕝ, ?
@@ -425,6 +440,7 @@ hitTauRĩam, "mid-propered {grammar}", ANV', ᑭᑦ᙮ᑖ᙮ᕇᐊᒻ, ?
 hit{e}yan, "walking in the middle of a road", N{V}N hit {tew} yan, ᑭ{ᑦ/ᑌ}ᔭᓐ, ?
 hĩyular, "plan, grand scheme", VVN, ᑮᔫᓚᕐ, ?
 hnym'rĩm, "plain language, understandable language", (N)+N (hnym) rim, ᑭᓂᒻᐧᕇᒻ, ?
+hohĩr, "-keeper, guardian {responsible for a tenant rohi'nim}", NN hoh hir, ᑯᑮᕐ, ?
 Hon, "perception, intuition, hypnagogic thought-pattern", N, ᙮ᑯᓐ, ?
 HonDah, "timeline drift, coming to attention in a situation different than expected/remembered", VV, ᙮ᑯᓐ᙮ᑕᒃ, ?
 hopam, "cookie", VN, ᑯᐸᒻ, ?
@@ -438,6 +454,7 @@ ihfi'reĩ, "example, for example", Num+V+N, ᐃᕝᕕᐧᕂᐤ, ?
 ihleĩ, "same, identical", nV ih lei, ᐃᒃᓓᐤ, ?
 ilar, "soft coat / undercoat / fuzz", AN, ᐃᓚᕐ, ?
 ilash, wire, AN, ᐃᓚᔥ, ?
+ilbit, "cheap, inexpensive", AN il bit, ᐃᓪᐱᑦ, ?
 ilef, short, AN, ᐃᓓᕝ, ?
 ilbĩm, "smallest/atomic part", AN, ᐃᓪᐲᒻ, ?
 ilfefĩr, "small chance, unlikely possibility", AVN, ᐃᓪᕓᕖᕐ, ?
@@ -496,6 +513,7 @@ kerfĩchet, "bugdet, allowance, allotment", VVN, ᑫᕐᕖᒉᑦ, ?
 kerpih/kerpĩh, "pear", VN, ᑫᕐ{ᐱ/ᐲ}ᒃ, ?
 kersaf, "receipt", VN, ᑫᕐᓴᕝ, ?
 kerteih, "present, meaningful gift", VN, ᑫᕐᑌᐤᒃ, ?
+ketrĩh, "suggestion, advice {esp. unsolicited advice}", VN het rih, ᑫᑦᕇᒃ, ?
 KetsFĩr, "broken/inconsistent timeline prior to backfill, plot hole or inconsistency in a story, absurd series of events, non-sequitur", NN, ᙮ᑯᒡ᙮ᕖᕐ, ?
 KetsRĩm, "unpleasant/discordant noise", NN, ᙮ᑫᒡ᙮ᕇᒻ, ?
 ketsrĩt, "nagging, fault, finding fault", NN, ᑫᒡᕇᑦ, ?
@@ -520,6 +538,7 @@ laaufĩr, "other land / branch of time", PN+N, ᓛᐤᕖᕐ, ?
 laau'fĩres, "story from other lands / branches of time", PN+N, ᓛᐤᐧᕖᕂᔅ, ?
 laauhof, "preserved", A+N, ᓛᐤᑯᕝ, ?
 laaukets, "grudge, bad blood", AN, ᓛᐤᑫᒡ, ?
+laaumĩhon, "prophecy, long-term foresight", AVN lau mi/mih hon, ᓛᒦᑯᓐ, ?
 laaumol, "preserve, preserved sauce", A+N, ᓛᒧᓪ, ?
 Laaum'TakRoun, "town/city clock", PN+NN, ᙮ᓛᐤᒻᐧ᙮ᑕᒃ᙮ᕈᐤᓐ, ?
 LaaunSha, "temporal correspondence {?cf augury-contact vocab}", NN, ᙮ᓛᐤᓐ᙮ᔕ, ?
@@ -538,8 +557,10 @@ laftaleh, "wardrobe", NNN, ᓚᕝᑕᓓᒃ, ?
 laftalih, "clothes closet, wardrobe", NNN, ᓚᕝᑕᓕᒃ, ?
 lahsaf, "curtain", NN, ᓚᒃᓴᕝ, ?
 laĩbish, "lip", NN, ᓚᐄᐱᔥ, 6
+laĩbit, "cheap, affordable, discounted, discount", AN lai bit, ᓚᐄᐱᑦ, ?
 laĩbĩz, "honey, honeybee", NN, ᓚᐄᐱᔅ, ?
 laĩdhei, "punch {beverage}", VN, ᓚᐄᕞᐤ, ?
+laĩdohrin, "puzzle, fun conundrum, brainteaser, guessing game", ANN lai toh rin, ᓚᐄᑐᒃᕆᓐ, ?
 laĩfefĩm, "peace, friendly atmosphere", AVN, ᓚᐄᕓᕖᒻ, ?
 laĩfehĩm, "peace, forgiveness, comfortable atmosphere", VVN, ᓚᐄᕓᑮᒻ, ?
 laĩpihmol, "jam, preserve", ANN, ᓚᐃᐱᒃᒧᓪ, ?
@@ -548,11 +569,13 @@ laĩ'usmul, "milkshake", A+PN, ᓚᐄᐧᐆᔅᒨᓪ, ?
 LanPĩf, "~second/moment", NN, ᙮ᓚᓐ᙮ᐲᕝ, ?
 lar, "coat/fur/hair", N, ᓚᕐ, ?
 larhih, "skin", NN, ᓚᕐᑭᒃ, ?
+larĩdohrin, "fun conundrum, riddle, guessing game", AVNN la ri toh rin, ᓚᕇᑐᒃᕆᓐ, ?
 larĩhofrĩm, "cheerfulness, good cheer", VVN, ᓚᕇᑯᕝᕇᒻ, ?
 larĩt'hnym, "carefree/fun-loving hnym", VV'+N, ᓚᕇᑦᐧᑭᓂᒻ, ?
 larkets, "tangle, cowlick", NN, ᓚᕐᑫᒡ, ?
 laroh, "sheep", NN, ᓚᕈᒃ, ?
 larozh, beard, N+A, ᓚᕐᐅᔥ, ?
+lasaf, "strip of paper, *belt", NN las{/lar} saf, ᓚᓴᕝ, ?
 lashfeĩh, "streamer", NA', ᓚᔥᕓᐄᒃ, ?
 lashĩf, fluffy tail, N, ᓚᔒᕝ, ?
 lashir, "curl, spool", NN, ᓚᔑᕐ, ?
@@ -600,6 +623,7 @@ lĩfĩr, "lineage", VN, ᓖᕖᕐ, ?
 Lih, "shape, form, outline", N, ᙮ᓕᒃ, ?
 Lĩmĩl, rain {in the sky}, N'N, ᙮ᓖᒦᓪ, ?
 LĩmTahBip, "period {sentence ending} :grammar:", VN, ᙮ᓖᒻ᙮ᑕᒃ᙮ᐱᑉ, ?
+lincheh, "relation, family relation implying dependency or mutual aid, dependency, dependent", NN lin cheh, ᓓᓐᒉᒃ, ?
 linin, "solid matter, solid object", VN, ᓕᓂᓐ, ?
 linkelim, "steel", VNN lin kel lim, ᓕᓐᑫᓕᒻ, ?
 linmol, "paste, thick liquid, *glue", VN, ᓕᓐᒧᓪ, ?
@@ -630,6 +654,8 @@ Lor, mountain/peak, N, ᙮ᓗᕐ, ?
 Lorm, castle/stronghold, N, ᙮ᓗᕐᒻ, 城
 LoTah, "~hour {of the evening/night}", NN, ᙮ᓗ᙮ᑕᒃ, ?
 LoTar, lunar imprisonment, NN, ᙮ᓗ᙮ᑕᕐ, ?
+loukel, "band, bracelet, {Earth:} *ring", AN lo/lou kel, ᓗᐤᑫᓪ, ?
+lufĩrih, "small tree, sapling, shrub", VNn lu fir ih, ᓘᕖᕆᒃ, ?
 lufĩrkiw, "tree root", VNN, ᓘᕖᕐᑭᔾ, ?
 lufĩrlin, "branch", VNN, ᓛᕖᕐᓕᓐ, ?
 lufur, "fertilizer, compost", VN, ᓘᕘᕐ, ?
@@ -668,10 +694,15 @@ Luth, "clamor, noise", N, ᙮ᓘᕪ, ?
 luthrĩm, "argument, debate, dispute, raised voice", NN, ᓘᕪᕇᒻ, ?
 mach, "stallion {Ei'Lirĩm dialect}", N, ᒪᒡ, 男
 mama, "mama, mother", N, ᒪᒪ, ?
-mən, "{gender-neutral, dialect} ordinary hnym", N, ᒣᓐ, ?
+Meh, "common, ordinary", N/A meh, ᙮ᒣᒃ, ?
+mehĩm, "common crowd, ordinary herd, common people", NN meh him, ᒣᑮᒻ, ?
+mekien, "ordinary, everyday", A(N) me (kien), ᒣᑭᐁᓐ, ?
+men/mən, "{gender-neutral, dialect} ordinary hnym", N, ᒣᓐ, ?
+menin, "ordinary object, mundane object", NN me/men{/meh} nin, ᒣᓂᓐ, ?
 Mep, "pattern, arrangement", N, ᒣᑉ, ?
 MePaĩ, "striated rock", NN, ᙮ᒣ᙮ᐸᐄ, ?
 meparin, "plan, planning", V+N, ᒣᐸᕆᓐ, ?
+micheh, "causally dependent action, dependent, dependency, prerequisite, consequence", VN mi cheh, ᒥᒉᒃ, ?
 Mĩ{f}Faĩ, "amulet, magic gem", NN, ᙮ᒦ{ᕝ}᙮ᕙᐄ, ?
 MĩFen, "to-do", N(V), ᙮ᒦ᙮ᕓᓐ, ?
 MĩFĩc, "magic book, grimoire, illustrated manuscript", NN, ᙮ᒦ᙮ᕖᒃ, ?
@@ -681,6 +712,7 @@ MĩfRĩm, "magical / arcane term", NN, ᙮ᒦᕝ᙮ᕇᒻ, ?
 miftef, "technique", NN, ᒥᕝᑌᕝ, ?
 miftefik, "magic 'trick', technique", NN', ᒥᕝᑌᕕᒃ, ?
 mihlin, "guild, craft association, *corporation", VN, ᒥᒃᓕᓐ, ?
+mĩhon, "foresight, accurate anticipation", VN mi/mih hon, ᒦᑯᓐ, ?
 mĩlaut, "island", NN, ᒦᓛᑦ, ?
 mĩlbĩr, "water pipe", NN, ᒦᓪᐲᕐ, ?
 mĩlbĩroul, "water pipe", NNN, ᒦᓪᐲᕈᐤᓪ, ?
@@ -703,6 +735,7 @@ mĩrith, "air", NN, ᒦᕆᕪ, ?
 Mı̊rTaf, weather factory, NN, ᙮ᒦᐤᕐ᙮ᑕᕝ, ?
 mı̊rtef, weathercraft, NN, ᒦᐤᕐᑌᕝ, ?
 mitfelin, "business, association", NVN, ᒥᑦᕓᓕᓐ, ?
+mitfenih, "todo, task, assignment, undertaken", NVn mit fen ih, ᒥᑦᕓᓂᒃ, ?
 mitfetah, "workplace", NVN, ᒥᑦᕓᑕᒃ, ?
 mitfetal, "office building, business building", NVN, ᒥᑦᕓᑕᓪ, ?
 mitfetarb, "large office building, large company", NVN, ᒥᑦᕓᑕᕐᑉ, ?
@@ -747,6 +780,7 @@ heheh'qurĩm, "gaffe, awkward pronouncement esp. by a hnym who should know beter
 neheh'rĩm, "grammatically odd/stilted utterance", VN+N, ᓀᑫᒃᐧᕇᒻ, ?
 NehRĩm, "unpleasant/conflicted feelings", NN, ᙮ᓀᒃ᙮ᕇᒻ, ?
 neĩhĩm, "unsociable, introverted", VN nei him, ᓀᐤᑮᒻ, ?
+nekets/nehets, "broken", VN neh hets, ᓀᑫᒡ, ?
 nelap, "mouth {for drinking/eating}", VN, ᓀᓚᑉ, ?
 nelim, desire, V', ᓀᓕᒻ, ?
 nemkel, "copper", NN, ᓀᒻᑫᓪ, ?
@@ -896,6 +930,7 @@ qulap, "mouth {for speaking}", VN, ᖂᓚᑉ, ?
 quleĩt, "compliment, speech in praise", VN, ᖂᓓᐤᑦ, ?
 qulĩm, "mode of speech, saying, personal saying", VS+N, ᖂᓕᒻ, ?
 qulun, "impactful/thespian saying, witticism, *misspoken saying", VN, ᖂᓘᓐ, ?
+qumĩm, "ambiguity, uncertainty, uncertain/ambiguous point in a description", VN qu mim, ᖂᒦᒻ, ?
 qurem, "sentence, utterance", VN, ᖂᕂᒻ, ?
 qurĩf, "eloquence, confidence", VN, ᖂᕇᕝ, ?
 qurĩl, "paragraph, addendum", VN, ᖂᕇᓪ, ?
@@ -984,9 +1019,11 @@ RinKor, "blasphemy, absurd blasphemy", NN, ᙮ᕆᓐ᙮ᑯᕐ, ?
 rinrĩhĩt, "reasoning", NVN, ᕆᓐᕇᑮᑦ, ?
 rin'shi, "written word / writing", N, ᕆᓐᐧᔑ, 理字
 RinSyl, "furigana-like annotation for HĩrShi phonetic reading :grammar:", NN, ᙮ᕆᓐ᙮ᓯᓪ, ?
+rĩketih, "suggestion, advice, piece of advice", VVn ri/rih het ih/tih, ᕇᑫᑎᒃ, ?
 rikirĩm, intuition/recollection/nostalgia, VN, ᕇᑭᕇᒻ, ?
 rı̊kirĩm, "intuition / recollection {of other timelines}", VN, ᕇᐤᑭᕇᒻ, ?
 rikirin, thought/reasoning, VN, ᕇᑭᕆᓐ, ?
+rĩquae/rı̊quae, "ambassador, representative of Quaehĩrrh, often not a hı̊quae but uttering hı̊quae'qurĩm; schoolteacher in capacity as representing TaiRĩm", Vn ri quae, ᕇ{ᐤ}ᕾ, ?
 rĩriw, "hearing someone out, active listening", VN, ᕇᕆᔾ, ?
 rĩshi, script/record, VS+N, ᕇᔑ, 唱字
 rĩt, "voice, speech", N, ᕇᑦ, ?
@@ -1002,6 +1039,7 @@ riw, ear, N, ᕇᔾ, ?
 Roh, "sentient quadruped {highly inclusive but slightly patronizing category}", N, ᙮ᕈᒃ, ?
 rohĩ'nim, "sentient being {inclusive category}", V+N, ᕈᑮᐧᓂᒻ, ?
 rohĩrm, "bull-horns, curved horns", NN, ᕈᑮᕐᒻ, ?
+rohoh, "pig, ignoramus", NN roh hoh, ᕈᑯᒃ, ?
 roulash, "flexible tubing", NN, ᕈᐤᓚᔥ, ?
 roumĩl, "water pipe, plumbing", NN, ᕈᐤᒦᓪ, ?
 roumĩlash, "water hose", NNN, ᕈᐤᒦᓚᔥ, ?
@@ -1028,6 +1066,9 @@ SaiRĩm, "greenery", NN, ᙮ᓴᐃ᙮ᕇᒻ, ?
 saĩ'silĩm, "digestion", N+AN, ᓴᐄᐧᓯᓖᒻ, ?
 saital, "shed, gazebo, garden house", NN, ᓴᐃᑕᓪ, ?
 sal, sheet/page, N, ᓴᓪ, ?
+salar, "belt {clothing}", NN sa/sal lar, ᓴᓚᕐ, ?
+salaum, "belt {geographic area}, region", NN sa/sal lam, ᓴᓛᒻ, ?
+saleh, "ring, belt {geometric shape}", NN sa/sal leh, ᓴᓓᒃ, ?
 sauleĩ, "early", AN, ᓵᓓᐤ, ?
 Sei, star, N, ᙮ᓭᐤ, ?
 Seihon, "unusual/unique perception", NN, ᙮ᓭᐤᑯᓐ, ?
@@ -1049,8 +1090,10 @@ Shĩr, "feather, quill", N, ᙮ᔒᕐ, ?
 shisaf, "document, manuscript", VN, ᔑᓴᕝ, ?
 shiyorĩm, "schematic, blueprint, diagram", VVN, ᔑᔪᕇᒻ, ?
 shiyot, "schematic, template", VN, ᔑᔪᑦ, ?
+SĩhTeSafLin, "Möbius strip", ANNN sih te{/tep} saf lin, ᙮ᓰᒃ᙮ᑌ᙮ᓴᕝ᙮ᓕᓐ, ?
 sifeĩrĩm, "composition, aria", NVN, ᓯᕓᐤᕇᒻ, ?
 sĩfĩtal, "birdhouse", VVN, ᓰᕖᑕᓪ, ?
+sĩhtep'lasaf, "Möbius strip", AN+NN sih tep las{/lar} saf, ᓰᒃᑌᑉᐧᓚᓴᕝ, ?
 silar, "fuzz, soft coat", AN, ᓯᓚᕐ, ?
 silfehon, "oblivious, clueless", AVV, ᓯᓪᕓᑯᓐ, ?
 silĩm, "rest, recuperation", AN, ᓯᓖᒻ, ?
@@ -1189,6 +1232,7 @@ tərlap, "mouth {anatomical, for picking things up}, jaw", NN, ᑌᕐᓚᑉ, ?
 tərliw, "chest, barrel", NN, ᑌᕐᓕᔾ, ?
 tər'mĩleh, "bucket", NN, ᑌᕐᐧᒦᓓᒃ, ?,
 termit, "property, possession", VN, ᑌᕐᒥᑦ, ?
+ternin/tərnin, "property, i.e. goods", VN ter nin, ᑌᕐᓂᓐ, ?
 tərplets, "fishing", VN, ᑌᕐᑉᓓᒡ, ?
 tər'shi, "mouthwriting", NN, ᑌᕐᐧᔑ, ?
 tərtaauf, "property, estate, territory", VN, ᑌᕐᑖᐤᕝ, ?
@@ -1268,6 +1312,7 @@ urtar, dungeon, PN, ᐆᕐᑕᕐ, ?
 urtarlam, "dungeon, oubliette", PN, ᐆᕐᑕᕐᓚᒻ, ?
 urte'hĩr, "lowly", P+N, ᐆᕐᑌᐧᑮᕐ, ?
 urtelaaum, "backyard", PN+N, ᐆᕐᑌᓛᐤᒻ, ?
+urtemit, "underhanded/unfair dealing, sloppy work, low-grade homework", (P)N (urte) mit, ᐆᕐᑌᒥᑦ, ?
 urtər, "neck", P+N, ᐆᕐᑌᕐ, ?
 urte'rĩm, "despondent", P+N, ᐆᕐᑌᐧᕇᒻ, ?
 urteyan, "backwards", PN+N, ᐆᕐᑌᔭᓐ, ?
@@ -1297,6 +1342,7 @@ yaunim, "raider, gangster, bandit, pirate", NN, ᔮᓂᒻ, ?
 YauRĩm, "wrath, anger", NN, ᙮ᔮ᙮ᕇᒻ, ?
 yaya, daddy, N, ᔭᔭ, ?
 YeChet, "tool, gizmo, appliance", VN, ᙮ᔦ᙮ᒉᑦ, ?
+YeFes, "automatic, automated, mechanized", NN ye fes, ᙮ᔦ᙮ᕓᔅ, ?
 yefĩchet, "{early} computer/calculator, 'accounting machine'", VVN, ᔦᕖᒉᑦ, ?
 YeFı̊ts, " electric", NN, ᙮ᔦ᙮ᕖᐤᒡ, ?
 yeluf, "machine-smoke, exhaust, pollution", NN, ᔪᓘᕝ, ?
@@ -1325,9 +1371,10 @@ yotim, "distance, measurement of distance", VN, ᔪᑎᒻ, ?
 yotmol, "amount of semi-solid, amount of uncountable substance", VN yot mol, ᔭᑦᒧᓪ, ?
 yotmĩl, "amount of water, amount of liquid", VN yot mil, ᔭᑦᒦᓪ, ?
 yotnil, "amount of liquid, amount of uncountable substance", VN yot nil, ᔭᑦᓂᓪ, ?
-yotsĩ'lash, "string-bow instrument e.g. viola, cello", VV+N, ᔪᒌᐧᓚᔥ, ?
+yotsĩ'lash, "string-bow instrument e.g. viola, fiddle, cello", VV+N, ᔪᒌᐧᓚᔥ, ?
 yotsĩr, "bow on a stringed instrument", VN, ᔪᒌᕐ, ?
 yulmep, "plan", NN, ᔫᓪᒣᑉ, ?
 yulqat'qamif, "special talent, unusual talent", VN+VN, ᔫᓪᖃᑦᐧᖃᒥᕝ, ?
+yulqat'qamih, "special talent, contribution to the herd", VN+VN, ᔫᓪᖃᑦᐧᖃᒥᒃ, ?
 zin'chetap, "rhythm, dance rhythm, dance step", N+VN, ᓯᓐᐧᒉᑕᑉ, ?
 zintap, "rhythm, dance step", NN, ᓯᓐᑕᑉ, ?
