@@ -14,7 +14,8 @@ Quaehĩrrh'rĩm Language Project
 index of materials
 * [`KinSyl.md`](KinSyl.md) -- aultum'shi syllabary, coinciding with Unicode Canadian Syllabics
 * [`HirShi.md`](HirShi.md) -- notes on HĩrShi and KanShi ideographic characters
-* `docs/` -- sample texts in Quaehĩrrh'rĩm
+* `docs/` -- sample texts in Quaehĩrrh'rĩm (brief, with glosses cf [`glossing.md`](glossing.md))
+  - TBD link additional repo for longer MLP:fĩm show scripts and lyrics
 * `wordlists/` -- vocabulary, CSV format, by part of speech
 * `hirshi/` -- lists of KanShi and/or HĩrShi glyphs and readings, CSV format
 * `keyboards/` -- *experimental* keyboard layouts for KinSyl (MIT licensed, cf [keyman project](https://github.com/keymanapp/keyboards))
