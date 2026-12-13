@@ -45,14 +45,15 @@ let "TOKI_PONA_GOAL = $LINES - 1"
 let "TOKI_PONA_PLACED = $PLACED - 1"
 let "TOKI_PONA = $TOKI_PONA_GOAL - $INCOMPLETE"
 
-# quota begins on Sep 14, 2025
-DNOW=$(date -d "now" +%s)
+# initial transmission burst -- quota began on Sep 14, 2025, with two resets
+#DNOW=$(date -d "now" +%s)
 #session1: DSTART=$(date -d "Sep 13, 2025" +%s) #-> 500w
 #session2: DSTART=$(date -d "Jan 07, 2026" +%s) #-> 700w
-DSTART=$(date -d "Mar 04, 2026" +%s)
-DAYS=$(( (DNOW - DSTART) / 86400 ))
+#session3: reached 2510/2115 on 2026-12-12 encompassing thru 10-22
+#DSTART=$(date -d "Mar 04, 2026" +%s)
+#DAYS=$(( (DNOW - DSTART) / 86400 ))
 #session1: let "QUOTA = 5 * $DAYS"
-let "QUOTA = 700 + 5 * $DAYS"
+#let "QUOTA = 700 + 5 * $DAYS"
 
 # count commits
 COMMITS=$(git log --oneline | wc -l)
@@ -60,7 +61,7 @@ COMMITS=$(git log --oneline | wc -l)
 # display results
 wc wordlists/* --total=never
 echo ===
-echo total $COUNT words overall, of quota $QUOTA
+echo total $COUNT words overall
 echo total $(cat wordlists/* | grep core100 | wc -l) words core100, target ~100
 echo total $(check_wordlists_nolore wordlists/*A.csv) words grade-A core100/laautep/numerals/phrases, target range 144~256
 echo total $(check_wordlists wordlists/*A.csv) words grade-A total, target 256~300 including names/?lore
@@ -76,8 +77,3 @@ echo total $BASIC_ENGLISH vocab for cf-basic-english.csv, goal $BASIC_ENGLISH_GO
 echo total $SPREAD lines of kinsyl-spread.csv, goal $SPREAD_GOAL
 echo total $HIRSHI HirShi/KanShi readings
 echo total $COMMITS commits
-if [ "$COUNT" -lt "$QUOTA" ]; then
-    echo ===
-    echo WARNING: language reconstruction currently behind quota.
-    echo Dark Magos Kaelith has been notified.
-fi
