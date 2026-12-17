@@ -19,10 +19,12 @@ Imi, "{TRB} meaning, intent, presence-action", V, ᐃᒥ, ?
 Ir, "{TRB} motion, quality", ?, ᐃᕐ, ?
 Iri, "{TRB} steadfast quality, abiding", V, ᐃᕆ, ?
 Ishi, "{TRB} ongoing motion, persistent motion", V, ᐃᔑ, ?
+Iti, "{TRB} substrate, modal causality, dependent cause", V iti, ᙮ᐃᑎ, ?
 Kin, "{of the hnym}, hnym/pony {collective}", N, ᙮ᑭᓐ, {马/馬}
 La, lighthearted/fearless, A, ᙮ᓚ, ?
 Lai, "{TRB} gentle, resilient", A, ᙮ᓚᐃ, ?
 Lin, "{TRB} bond, stable matter, association", N, ᙮ᓕᓐ, ?
+LiRĩLĩm, "hĩrin'rin stanza hinge :grammar:", VVN li ri lim, ᙮ᓕ᙮ᕇ᙮ᓖᒻ, ?
 Ltei, "merged phoneme for Alu/Tei", N, ᙮ᓪᑌᐤ, ?
 Mĩh, "{TRB} skill, talent, contribution to the herd, craft", N, ᙮ᒦᒃ, ?
 MiLaĩ, "{hĩrin'rin} easy to do", VN, ᙮ᒥ᙮ᓚᐄ, ?
@@ -35,12 +37,17 @@ Nit, "{TRB} detail", N nit, ᙮ᓂᑦ, ?
 Nol, "{TRB} ?also to do with liquids, smoothness", N, ᙮ᓄᓪ, ?
 QuaeRĩm, "hĩrin'rĩn tritone / 3-stanza :grammar:", Num+N, ᙮ᕾ᙮ᕇᒻ, ?
 QĩRĩLah, "hĩrin'rin 3stanza opener :grammar:", Num+VN, ᙮ᖀ᙮ᕇ᙮ᓚᒃ, ?
+QĩRĩLĩm, "hĩrin'rin 3-stanza :grammar:", nVN qi ri lim, ᙮ᖀ᙮ᕇ᙮ᓖᒻ, ?
 QĩRĩTah, "hĩrin'rin 3stanza closer :grammar:", Num+VN, ᙮ᖀ᙮ᕇ᙮ᑕᒃ, ?
 QulShi, "HĩrShi encoding multiple syllables :grammar:", VN, ᙮ᖂᓪ᙮ᔑ, ?
 ReĩLo, "{hĩrin'rin} moonrise/moonlight", VN, ᙮ᕂᐤ᙮ᓗ, ?
 ReĩTai, "{hĩrin'rin} sunrise/sunshine", VN, ᙮ᕂᐤ᙮ᑕᐃ, ?
 Req, "{TRB relating to verb / re'qukap} :grammar:", N, ᙮ᕂᖅ, ?
+RĩLahBĩm, "hĩrin'rin stanza opener :grammar:", VNN ri lah bim, ᙮ᕇ᙮ᓚᒃ᙮ᐲᒻ, ?
 RĩLĩm, "hĩrin'rĩn stanza / intonational phrase :grammar:", VN, ᙮ᕇ᙮ᓖᒻ, ?
+RĩLin, "stanza hinge :grammar:", VN ri lin, ᙮ᕇ᙮ᓕᓐ, ?
+RĩTahBĩm, "hĩrin'rin stanza closer :grammar:", VVN ri tah bim, ᙮ᕇ᙮ᑕᒃ᙮ᐲᒻ, ?
+RĩTahLin, "hĩrin'rin stanza hinge :grammar:", VVN ri tah lin, ᙮ᕇ᙮ᑕᒃ᙮ᓕᓐ, ?
 Rtsĩh, "{hĩrin'rin} enterprise cf ReĩTsih", N, ᙮ᕐᒌᒃ, ?
 Sah, "{TRB} parchment, bark", N, ᙮ᓴᒃ, ?
 Sha, connection, N, ᙮ᔕ, ?
@@ -59,5 +66,6 @@ Tin, "{TRB} precision", N tin, ᙮ᑎᓐ, ?
 Tĩm, "{TRB} reaction, response", N tim, ᙮ᑏᒻ, ?
 Yenn, "{hĩrin'rin} resource", N, ᙮ᔦᓐᓐ, ?
 YiRĩLah, "hĩrin'rin 4stanza opener :grammar:", Num+VN, ᙮ᔦ᙮ᕇ᙮ᓚᒃ, ?
+YiRĩLĩm, "hĩrin'rin 4-stanza :grammar:", nVN yi ri lim, ᙮ᔨ᙮ᕇ᙮ᓖᒻ, ?
 YiRĩTah, "hĩrin'rin 4stanza closer :grammar:", Num+VN, ᙮ᔦ᙮ᕇ᙮ᑕᒃ, ?
 Yul, "{TRB} plan, arrangement", N, ᙮ᔫᓪ, ?
