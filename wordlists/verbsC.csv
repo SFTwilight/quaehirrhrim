@@ -2,6 +2,7 @@ RimSyl, EngRĩm, PoS, KinSyl, HĩrShi
 aauten-, "different, *different from before", VS, ᐋᐤᑌᓐ, ?
 afĩrni-, "wake up / come to one's senses", VS, ᐊᕖᕐᓂ, ?
 alu-, trade/exchange, VS, ᐊᓘ, {貿/替}
+aluker-, "make a trade, make a deal", VV alu ker, ᐊᓘᑫᕐ, ?
 alulĩm-, "fall asleep", VS, ᐊᓘᓖᒻ, ?
 anfĩ-, "awake, wake up {casual}", VS, ᐊᓐᕖ, ?
 anifĩ-, "join, befriend into an existing group", VS, ᐊᓂᕖ, ?
@@ -107,7 +108,7 @@ feterĩ-, "to permit, to allow", VS, ᕓᑌᕇ, ?
 fĩdokaf-, "banquet, shared meal, dining together", VS, ᕖᑐᑲᕝ, ?
 -fĩfe, "capable of being", VV fi fe, ᕖᕓ, ?
 fĩker-, "lend or return, pass around a useful item", VS, ᕖᑫᕐ, ?
-fĩket-, "add {arithmetic}, add numbers", VV fi ket, ᕖᑫᑦ, ?
+fĩket-, "add {arithmetic}, add numbers, offer a useful item", VV fi ket, ᕖᑫᑦ, ?
 fĩleĩ-, "is related to", VS, ᕖᓓᐤ, ?
 fĩret-, "return something", VS, ᕖᕂᑦ, ?
 fĩrlin-, "entwine, weave", VS, ᕖᕐᓕᓐ, ?
@@ -134,6 +135,7 @@ hon'rĩhĩ-, "perceive generally, get the impression", VS, ᑯᓐᐧᕇᑮ, ?
 hundo-, "solve, diagnose, understand", VS, ᑰᓐᑐ, ?
 iche-, "step, walk, count out", VS, ᐃᒉ, ?
 kafdow-, "swallow (solid food)", VS, ᑲᕝᑐᔾ, ?
+ket-, "offer, hold out, {*TODO colliding with 'hard'}", V het, ᑫᑦ, ?
 ketsrihĩ-, "misremember, remember a slightly different timeline", ?, ᑫᒡᕆᑮ, ?
 kienret-, "release (a publication), publish, *let go into the world, *unleash", (N)V (kien) ret, ᑭᐁᓐᕂᑦ, ?
 komi-, "cause, make (someone do)", VS, ᑯᒥ, ?
@@ -158,6 +160,7 @@ leĩ-, bear/support/grow/expand, VS, ᓓᐤ, ?
 leĩdo-, "compete, play competitively, strive", VS, ᓓᐤᑐ, ?
 leĩfi-, "is equal to / equals / is balanced", VS, ᓓᐤᕕ, ?
 leĩfiar-, "equals, comes out to", VV', ᓓᐤᕖᐊᕐ, ?
+leimhĩrfe-, "self-responsible, mature", (p)NV (leim) hir fe, ᓓᐃᒻᑮᕐᕓ, ?
 leĩmi-, "to support, to bear up", VS, ᓓᐤᒥ, ?
 leĩmiam-, "equals, amounts to", VS', ᓓᐤᒥᐊᒻ, ?
 leĩmirĩ-, "to vote, to speak in support", VS, ᓓᐤᒥᕇ, ?
@@ -199,6 +202,7 @@ naĩmi-, "doesn't do", VS, ᓇᐄᒥ, ?
 nan-, "east + rise", VS, ᓇᓐ, {?/南}
 naripifĩ-, "to snow, snowfall", VS, ᓇᕆᐱᕖ, ?
 nedo-, seek/desire/want, VS, ᓀᑐ, ?
+neĩhefĩ-, "refuse to empathize", VAV hei he fi, ᓀᐤᑫᕖ, ?
 neli-, want/like, VS, ᓀᓕ, ?
 nemdow-, "swallow (something liquid)", VS, ᓀᒻᑐᔾ, ?
 nileĩ-, "equivalent, is equivalent to", VS, ᓂᓓᐤ, ?
@@ -217,6 +221,7 @@ pamfet-, "cook, bake, fix a meal", VV pam fet, ᐸᒻᕓᑦ, ?
 pan-, heat/warm, VS, ᐸᓐ, ?
 panfet-, "cook, bake, fix a meal, warm up food", VV pan fet, ᐸᓐᕓᑦ, ?
 parfĩ-, "burn", VV par fi, ᐸᕐᕖ, ?
+parhis-, "grill, grilled, ?? TODO cf Phiz", VV par his, ᐸᕐᑭᔅ [TODO check cf ᕿ], ?
 pef-, sting/pucker/?, VS, ᐯᕝ, ?
 pefi-, acidic, VS, ᐯᕕ, ?
 peĩ-, burn/glow, VS, ᐯᐤ, ?
@@ -268,6 +273,7 @@ rĩhi-, think, VS, ᕇᑭ, ?
 rı̊hĩ-, "have faith / believe", VS, ᕇᐤᑮ, ?
 rĩhĩreĩ-, "recollect, remember", VS, ᕇᑮᕂᐤ, ?
 rĩhomi-, "persuade", VS, ᕇᑯᒥ, ?
+rĩket-, "suggest, advise", VV ri/rih het, ᕇᑫᑦ, ?
 rĩleĩ-, "to compliment, to praise", VS, ᕇᓓᐤ, ?
 rĩmi-, "to vibe, to rhyme", VS, ᕇᒥ, ?
 rĩni-, "{to be said like}", VS, ᕇᓂ, ?
@@ -283,6 +289,7 @@ rĩyu-, "praise, appreciate", VS, ᕇᔫ, ?
 ruhĩ-, "guard, defend, enforce", VS, ᕉᑮ, ?
 saftah-, "print, write", VS, ᓴᕝᑕᒃ, ?
 saĩrĩhĩ-, "ruminate, ponder", N+VS, ᓴᐄᕇᑮ, ?
+saiyoh-, "cultivate, grow food", V/N:NV sai yoh, ᓴᐃᔪᒃ, ?
 saltap-, "print, type up", VS, ᓴᓪᑕᑉ, ?
 shibo-, "shut, close", VS, ᔑᐳ, ?
 somi-, "to show affection", VS, ᓱᒥ, ?
@@ -303,6 +310,7 @@ tashif-, "fasten, connect", VS, ᑕᔑᕝ, ?
 Tefcefĩ-, "faceplant, mess up, make a clumsy mistake", VS, ᙮ᑌᕝᒉᕖ, ?
 Tefrĩhi-, "understand clearly, consider it obvious", N+VS, ᙮ᑌᕝᕇᑭ, ?
 Teichĩ-, "smile", VS, ᙮ᑌᐤᒌ, ?
+tek-, "acquire, potentially acquire, call dibs, reserve, *discover", V teh, ᑌᒃ, ?
 tenfĩ-, "again, repeat", VV ten fi, ᑌᓐᕖ, ?
 teqĩr-, "move by telekinesis, {as noun:} telekinetic aura", V/N:NV {ter} qir, ᑌᖀᕐ, ?
 terfĩ-, "pick up, pick out, choose from a display", VS, ᑌᕐᕖ, ?
@@ -319,9 +327,12 @@ tsetefi-, "blockhead, stupid, to mess up, to headhoof in frustration", NN+VS, �
 tsinyot-, "measure an angle, {as noun:} angle", VS, ᒋᓐᔪᑦ, ?
 ulfiker-, "lend", VS, ᐆᓪᕕᑫᕐ, ?
 ulfĩret-, "return a borrowed item {e.g. library book}", VS, ᐆᓪᕖᕂᑦ, ?
+ulkomi-, "stop someone from doing something", PVV ul ho/hom mi, ᐆᓪᑯᒥ, ?
+ulmeĩ-, "finish, wrap up, clean up", PV ul mei, ᐆᓪᒣᐤ, ?
 ulneĩ-, "stop doing, quit doing, refuse to continue", PV, ᐆᓪᓀᐤ, ?
 ulnerĩ-, "bid farewell", VS, ᐆᓪᓀᕇ, ?
 ulret-, "put back", VS, ᐆᓪᕂᑦ, ?
+ultah-, "stop, stop abruptly", PV ul tah, ᐆᓪᑕᒃ, ?
 ultefĩ-, "to have happened already", VS, ᐆᓪᑌᕖ, ?
 ulterĩ-, "to prepare / to make sure in advance", VS, ᐆᓪᑌᕇ, ?
 ulu-, "dwell, inhabit", VS, ᐆᓘ, ?
