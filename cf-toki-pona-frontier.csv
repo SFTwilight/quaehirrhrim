@@ -25,13 +25,13 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (= marks wordlist placement), RimSyl-fron
 "e (specifies an object)", particle (=A), er-, ᐁᕐ-
 "en (combines subjects)", particle (=A+B), "-che-, {che'li}", "-ᒉ-, {ᒉᐧᓕ}"
 "epiku (epic, awesome)", A (=A+?C), "artsel, {Tsel}", "ᐊᕐᒉᓪ, {᙮ᒉᓪ}"
-"esun (trade, transaction, exchange)", N (?B+?), "alumit, {reker-, aluker-}", "ᐋᓘᒥᑦ, {ᕂᑫᕐ-, ?}"
+"esun (trade, transaction, exchange)", N (?B+?), "alumit, {reker-, aluker-}", "ᐋᓘᒥᑦ, {ᕂᑫᕐ-, ᐊᓘᑫᕐ-}"
 "esun (trade/exchange-related, commercial)", A (?B+?), "alumit, {mitli-, mitfe-}", "ᐊᓘᒥᑦ, {ᒥᑦᓕ-, ᒥᑦᕓ-}"
 "esun (to trade, to exchange)", V (?need+A+?), "alu-, {reker-}", "ᐊᓘ-, {ᕂᑫᕐ-}"
 "ijo (thing, object, matter)", A (=A+A), "Nin, {Nim}", "᙮ᓂᓐ, {᙮ᓂᒻ}"
 "ijo (material, physical)", A (=B+? +?need -li), "ninli-, {ninat}", "ᓂᓇᑦ, {ᓂᓐᓕ-}"
 "ike (evil)", N (=A+?), "Kor, {NirKor, RinKor}", "᙮ᑯᕐ, {᙮ᓂᕐ᙮ᑯᕐ, ᙮ᕆᓐ᙮ᑯᕐ}"
-"ike (bad, evil, complex, unnecessary)", N (=A+?), "Kor, {...}", "᙮ᑯᕐ, {...}"
+"ike (bad, evil, complex, unnecessary)", N (=A+?), "Kor, {NirKor, RinKor, ..., naĩfen}", "᙮ᑯᕐ, {᙮ᓂᕐ᙮ᑯᕐ, ᙮ᕆᓐ᙮ᑯᕐ, ...}"
 "ike (to make something worse)", N (=B), kormi-, ᑯᕐᒥ-
 "ilo (tool, machine, device)", N (=A+?), "Yer, {Ye, yechet}", "᙮ᔦᕐ, {᙮ᔦ, ᔦᒉᑦ}"
 "ilo (useful, electronic, metallic)", A (?B+?), "yerfe-, yerin, {Kel}", "ᔦᕐᕓ-, ᔦᕆᓐ, {᙮ᑫᓪ}"
@@ -52,14 +52,14 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (= marks wordlist placement), RimSyl-fron
 "kala (fish, marine animal, sea creature)", N (=A,B+?), "plets, mĩlunim, {bilets/bĩlefs, mĩlets}", "ᑉᓓᒡ, ᒦᓘᓂᒻ {ᐱᓓᒡ/ᐲᓓᒡ, ᒦᓓᒡ}"
 "kalama (sound, noise)", N, "Rĩm, Luth", "᙮ᕇᒻ, ᙮ᓘᕪ"
 "kalama (loud, noisy, sound-making)", A, ..., ...
-"kalama (make noise, recite, play an instrument)", V, ..., ...
-"kama (event, arrival)", N, "ani-, {anirem}", "ᐊᓂ-, {ᐊᓂᕂᒻ}"
+"kalama (make noise, recite, play an instrument)", V, "..., {yotsĩ-, sĩdo-}", "..., {ᔪᒌ-, ᓰᑐ-}"
+"kama (event, arrival)", N, "ani-, Tan, Lan, {anirem, arem}", "ᐊᓂ-, ᙮ᑕᓐ, ᙮ᓚᓐ, {ᐊᓂᕂᒻ, ᐊᕂᒻ}"
 "kama (arriving, coming, future, summoned)", A, "ani-, are-, {...}", ...
 "kama (to become, to be in the process of doing something, to manage to, to succeed in)", Vp, "ani-, femi-, {...}", ...
 "kasi (plant, grass, herb, leaf)", N (=A,B+?), "Sai, lusai, lufĩr, {lu}", "᙮ᓴᐃ, ᓘᓴᐃ, {ᓘᕖᕐ, ᓘ}"
 "ken (ability, possibility, right, liberty)", N, "fe, fete-, fetem, {Rĩf}", "ᕓ, ᕓᑌ-, ᕓᑌᒻ, {ᕇᕝ}"
 "ken (able, possible)", A (=A), fe, ᕓ
-"ken (can do something, may do something)", Vp, "fe-, femi-", "ᕓ-, ᕓᒥ-"
+"ken (can do something, may do something)", Vp (=A+?), "fe-, {femi-}", "ᕓ-, {ᕓᒥ-}"
 "kepeken (use, practice)", N, Mif, ᙮ᒥᕝ
 "kepeken (to use something)", N, mifi-, ᒥᕕ-
 "kepeken (do something using, with the help of)", Pr (=A +?dupe in C), mifin-, ᒥᕕᓐ-
@@ -72,8 +72,8 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (= marks wordlist placement), RimSyl-fron
 "ko (powder, clay, paste, semi-solid)", N, "Pĩf, Bĩf, Mol, {molĩm}", "᙮ᐲᕝ, ᙮ᐲᕝ, ᙮ᒧᓪ, {ᒧᓖᒻ}"
 "kokosila [to decline to speak an auxlang]", V (=none), neĩ'alurĩ-, ᓀᐤᐧᐊᓘᕇ-
 "kon (air, essence, spirit, gas)", V (=A,?+?), "mĩr, {Rĩth}", "ᒦᕐ, {᙮ᕇᕪ}"
-"ku [official dictionary for auxlang]", N (=none), ya'‹ku›fĩc'na'‹toki'pona›, ᔭᐧ‹ᑰ›ᕖᒃᐧᓇᐧ‹ᑐᑭᐧᐳᓇ›
-"ku [study official dictionary for auxlang]", V (=none), aurĩshi'er'‹lipu'ku›, ᐋᕇᔑᐧᐁᕐᐧ‹ᓕᐴᐧᑰ›
+"ku [official dictionary for toki'pona auxlang]", N (=none), ya'‹ku›fĩc'na'‹toki'pona›, ᔭᐧ‹ᑰ›ᕖᒃᐧᓇᐧ‹ᑐᑭᐧᐳᓇ›
+"ku [study official dictionary for toki'pona auxlang]", V (=none), aurĩshi'er'‹lipu'ku›, ᐋᕇᔑᐧᐁᕐᐧ‹ᓕᐴᐧᑰ›
 "kule (colour, gender)", N (=A+?), "Chı̊f, {...}", "᙮ᒌᐤᕝ, {...}"
 "kule (colourful, painted)", A, chı̊shi-, ᒌᐤᔑ-
 "kule (to paint something a colour)", V, chı̊shi-, ᒌᐤᔑ-
@@ -110,7 +110,7 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (= marks wordlist placement), RimSyl-fron
 "loje (to colour something red)", V, reĩchı̊shi-, ᕂᐤᒌᐤᔑ-
 "lon (truth, life, existence)", N, "TauRĩn, LuMĩr, ...", ...
 "lon (real, true, present, existing)", A, "usni-, ...", "ᐆᔅᓂ-, ..."
-"lon (is true, exists)", V, ..., ...
+"lon (is true, exists)", V, "Tauni-, ...", "᙮ᑖᓂ-, ..."
 "lon (in, at, on)", Pr, "a/an-, ya-, {os-, osfi-, ante-, anta-}", "ᐊ/ᐊᓐ-, ᔭ-, {ᐅᔅ-, ᐅᔅᕕ-, ᐊᓐᑌ-, ᐊᓐᑕ-}"
 "luka ({hoof}, {hand, arm})", N (=A+?), "{Chet}, {terchifĩr, techer}", "{᙮ᒉᑦ}, {ᑌᕐᒋᕖᕐ, ᑌᒉᕐ}"
 "luka (five)", Num, leĩ, ᓓᐤ
@@ -131,16 +131,16 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (= marks wordlist placement), RimSyl-fron
 "mi (I, me, we, us)", N (=A), te{/teir}, ᑌ{/ᑌᐃᕐ}
 "mi (my, our)", A (=A'), teir{/te}, ᑌᐃᕐ{/ᑌ}
 "mije (man, male, husband)", N (=A), Mar, ᙮ᒪᕐ
-"mije (masculine)", A, marih/?marin, ᒪᕆᒃ
+"mije (masculine)", A, marin/marih, ᒪᕆᓐ/ᒪᕆᒃ
 "misikeke (medicine, cure)", N, ..., ...
-"misikeke (medicinal)", A, ..., ...
+"misikeke (medicinal)", A, "hen, hendo-", "ᑫᓐ, ᑫᓐᑐ-"
 "misikeke (to cure)", V, "hen-, {nohenmi-}", "ᑫᓐ-, {ᓄᑫᓐᒥ-}"
 "moku (food)", N, "Kaf, {Nem}", "᙮ᑲᕝ, {᙮ᓀᒻ}"
-"moku (edible, of food)", A, ..., ...
-"moku (to eat, to drink, to swallow)", V (=A+?), "fĩkaf-, Kaf, Nem, {qaf-, dowkaf-, downem-}", "ᕖᑲᕝ-, ᙮ᑲᕝ, ᙮ᓀᒻ, {ᖃᕝ-, ?, ?}"
-"moli (death)", N, Mur, ᙮ᒨ
-"moli (dead, dying)", A, ..., ...
-"moli (to kill)", V, ..., ...
+"moku (edible, of food)", A, "fekaf, {kafe-, Kafli-}", "ᕓᑲᕝ, {ᑲᕓ-, ᑲᕝᓕ-}"
+"moku (to eat, to drink, to swallow)", V (=A+?), "fĩkaf-, Kaf, Nem, {qaf-, dowkaf-, downem-}", "ᕖᑲᕝ-, ᙮ᑲᕝ, ᙮ᓀᒻ, {ᖃᕝ-, ᑐᔾᑲᕝ-, ᑐᔾᓀᒻ-}"
+"moli (death)", N, Mur, ᙮ᒨᕐ
+"moli (dead, dying)", A, "Mur, {are'Mur, are'Muryar}", "᙮ᒨᕐ, {ᐊᕂᐧ᙮ᒨᕐ, ᐊᕂᐧᒨᕐᔭᕐ}"
+"moli (to kill)", V, "Mur'mi-, {yaumurmi-, murkash-}", "᙮ᒨᕐᒥ-, {ᔮᒨᕐᒥ-, ᒨᕐᑲᔥ-}"
 "monsi (back, behind, rear, butt)", N (=A+?), "urtep, Chedh, {arnoh}", "ᐆᕐᑌᑉ, ᙮ᒉᕪ, {ᐊᕐᓄᒃ}"
 "monsuta (fear, monster)", N, ..., ...
 "monsuta (scary, monstrous)", A, ..., ...
@@ -148,25 +148,25 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (= marks wordlist placement), RimSyl-fron
 "mu (animal sound)", particle (=A+?), "mu~, {mĩa~, buf!}", "ᒨ~, {ᒦᐊ-, ᐴᕝ~}"
 "mun (moon, star, night sky object)", N (=A+?), "Lo, {Sei}", "᙮ᓗ, {᙮ᓭᐤ}"
 "mun (lunar, stellar)", A (=A+?), "Lo, {Sei}", "᙮ᓗ, {᙮ᓭᐤ}"
-"musi (game, art)", N, "laĩdorĩt, {FeĩMit}", "?, {?}"
-"musi (entertaining, artistic, amusing)", A, ..., ...
-"musi (to amuse, to play, to have fun)", V, "laĩdo-, ...", "ᓚᐄᑐ-, ..."
+"musi (game, art)", N, "laĩdorĩt, {FeĩMit}", "ᓚᐄᑐᕇᑦ, {᙮ᕓᐤ᙮ᒥᑦ}"
+"musi (entertaining, artistic, amusing)", A, "Laĩ, {FeĩLaĩ}", "᙮ᓚᐄ, {᙮ᕓᐤ᙮ᓚᐄ}"
+"musi (to amuse, to play, to have fun)", V, "laĩdo-, {laĩrĩ-}", "ᓚᐄᑐ-, {ᓚᐄᕇ-}"
 "mute (quantity)", N, "Chet, {rĩchet, fĩchet}", "᙮ᒉᑦ, {ᕇᒉᑦ, ᕖᒉᑦ}"
 "mute (many, more)", A, "Au-/Aau-, Yi-, {yile, aaufĩ, aauchet}", "᙮ᐋ/᙮ᐋᐤ, ᙮ᔩ, {ᔨᓓ, ᐋᐤᕖ, ᐋᐤᒉᑦ}"
 "mute (3)", Num (=A), quae, ᕾ
 "*mute (4 or more)", Num (=A), yi, ᔨ
 "mute (20)", Num, khĩm'yi, ᑮᒻᐧᔨ
 "n (hmm)", particle, hm{n}, ᒃᒻ{ᓐ}
-"namako (spice, addition)", N, ..., ...
-"namako (additional, extra)", A, ..., ...
-"namako (to add, to spice up)", V, ..., ...
+"namako (spice, addition)", N, chı̊kaf, ᒌᐤᑲᕝ
+"namako (additional, extra)", A, chı̊ket-, ᒌᐤᑫᑦ-
+"namako (to add, to spice up)", V, chı̊ket-, ᒌᐤᑫᑦ-
 "nanpa (number)", N, "Chet, fĩchet, {rĩchet}", "᙮ᒉᑦ, ᕖᒉᑦ, {ᕇᒉᑦ}"
 "nanpa (-th ordinal indicator, mathematical, numeric, digital)", A, "-fĩ, {fĩchet, rĩchet, yechet, yerin}", "-ᕖ, {ᕖᒉᑦ, ᕇᒉᑦ, ᔦᒉᑦ, ᔦᕆᓐ}"
 "nasa (weird, unusual, strange, drunk)", A, neheh, ᓀᑫᒃ
 "nasin (path, road, street, directive, way, custom)", N, "Res, {cheres, hĩres}", "᙮ᕂᔅ, {ᒉᕂᔅ, ᑮᕂᔅ}"
 "nasin (street-, true to the directive/way/custom)", A, ..., ...
 "nasin (to guide, to show the path)", V, "res'hĩ-, {ushĩ-, ...}", "ᕂᔅᑮ-, {ᐆᔅᑮ-, ...}"
-"nena (hill, mountain, button, bump, nose)", N, "Lof, {Lor, Lop, bit, bop, ...}", "᙮ᓗᕝ, {᙮ᓗᕐ, ᙮ᓗᑉ, ...}"
+"nena (hill, mountain, button, bump, nose)", N, "Lof, {Lor, Lop, bit, bop, ...}", "᙮ᓗᕝ, {᙮ᓗᕐ, ᙮ᓗᑉ, ᐱᑦ, ᐳᑉ, ...}"
 "nena (hilly, mountainous, bumpy)", A, ..., ...
 "ni (this, that)", N/A, "tu-, lu-, ra-", "ᑑ-, ᓘ-, ᕋ-"
 "nimi (word, name)", N, "Rĩm, {qukap, TeiRĩm, MitRĩm}", "᙮ᕇᒻ, {ᖂᑲᑉ, ᙮ᑌᐤ᙮ᕇᒻ, ᙮ᒥᑦ᙮ᕇᒻ}"
@@ -209,13 +209,13 @@ TokiPona + EngRĩm, TokiPona'quchı̊f (= marks wordlist placement), RimSyl-fron
 "poka (hip, side, nearby area)", N, "Tep, Feĩchedh, estep, {Tep}", "᙮ᑌᑉ, ᙮ᕓᐤᒉᕪ, ᐁᔅᑌᑉ, {᙮ᑌᑉ}"
 "poka (neighboring, nearby, at one's side)", A, "lautep, {este-, estelam, laute-}", "ᓛᑌᑉ, {ᐁᔅᑌ-, ᐁᔅᑌᓚᒻ, ᓛᑌ-}"
 "poki (box, container, bowl, cup, drawer)", N, "Bop, {...}", "᙮ᐳᑉ, {...}"
-"poki (to put in a box)", V, *ret'a'Bop, *ᕂᑦᐧᐊᐧ᙮ᐳᑉ
-"pona (good, simplicity)", N (=A), "Tau, ...", "᙮ᑖ, ..."
+"poki (to put in a box)", V, *ret'a'Bop-, *ᕂᑦᐧᐊᐧ᙮ᐳᑉ-
+"pona (good, simplicity)", N (=A), "Tau, Fis", "᙮ᑖ, ᙮ᕕᔅ"
 "pona (good, simple, friendly, peaceful)", A, ..., ...
-"pona (to improve, to fix)", V, ..., ...
-"pu [official manual for auxlang]", N (=none), ya'‹lipu›'fĩc, ᔭᐧ‹ᓕᐴ›ᐧᕖᒃ
-"pu [as told in the official manual for auxlang]", A (=none), ya'‹lipu›'fĩc'eli, ᔭᐧ‹ᓕᐴ›ᐧᕖᒃᐧᐁᓕ
-"pu [study the official manual for auxlang]", V (=none), "aurĩshi'er'‹lipu›'fĩc, rĩya'‹lipu›'fĩc", "ᐋᕇᔑᐧᐁᕐᐧ‹ᓕᐴ›ᐧᕖᒃ, ᕇᔭᐧ‹ᓕᐴ›ᐧᕖᒃ"
+"pona (to improve, to fix)", V, "Taumi-, ..., {hen-, yihen-, ayihen-}", "᙮ᑖᒥ-, ..., {ᑫᓐ-, ᔨᑫᓐ-, ᐊᔨᑫᓐ-}"
+"pu [official manual for toki'pona auxlang]", N (=none), ya'‹lipu›'fĩc, ᔭᐧ‹ᓕᐴ›ᐧᕖᒃ
+"pu [as told in the official manual for toki'pona auxlang]", A (=none), ya'‹lipu›'fĩc'eli, ᔭᐧ‹ᓕᐴ›ᐧᕖᒃᐧᐁᓕ
+"pu [study the official manual for toki'pona auxlang]", V (=none), "aurĩshi'er'‹lipu›'fĩc, rĩya'‹lipu›'fĩc", "ᐋᕇᔑᐧᐁᕐᐧ‹ᓕᐴ›ᐧᕖᒃ, ᕇᔭᐧ‹ᓕᐴ›ᐧᕖᒃ"
 "sama (similarity, sibling, someone's sibling)", N, ..., ...
 "sama (similar, like, sibling)", A, ..., ...
 "sama (as, like)", Pr, "-li, ...", "-li, ..."
