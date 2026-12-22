@@ -21,7 +21,7 @@ basic components
 compound word can be glossed with a hint re: the entire word e.g.
 - `N:NN` a noun composed of two noun particles
 - `V/N:NV` a verb stem that can also works as a noun
-- `N{/V}` a noun particle that rarely serves as a verb
+- `N{/V}` a noun particle or phrase that rarely serves as a verb
 ... not strictly necessary unless diverging from the obvious norm,
 since the wordlist files are marked `nouns`, `verbs` etc.
 
@@ -32,7 +32,7 @@ gloss may often be followed by TeiRĩBĩm decomposition
 - `qa{/qu}` indicates variant interpretations e.g. `qatei/qutei`
 - `che{/chet} mif` indicates alternative decomposition `CheMĩf` due to truncation
 - `hir'`, `mif'` indicates modified/derived/inflected morpheme e.g. `hĩrrh`, `mĩfi`
-- `hir'~fir` OzhAulHĩr fusion into one syllable `Hfĩrrh`
+- `hir'~fir` OzhAulHĩr or chorı̊ma fusion into one syllable `Hfĩrrh`
 - `tef~tei` non-lossy fusion into one syllable `Teif`
 
 # (b) Glossing for `docs/`
@@ -57,6 +57,7 @@ notable keywords used in the glosses: general
 - `OBJ`: definite object-marker `er-`
 - `ORD`: ordinal `-fĩ`
 - TBD `PROP\`: propered intonation `᙮` {generally omitted, simple capitalization is used to indicate instead}
+- `REFL`: `-im` reflexive-pronoun (e.g. `teim`, `leim`)
 - `VBLZ`: `-Ø` zero-derived verbalization (verbing a noun)
 
 notable keywords used in the glosses: verbal aspects
@@ -77,7 +78,7 @@ notable keywords used in the glosses: verbal aspects
 - `SHI`: chorı̊ma co-occurring clausal-aspect
 - `YAM`: verb aspect `-yam`, TBD
 
-notable keywords used in the glosses: pronoun precession (indicated e.g. `{PROX.3P/her}` for `teir`)
+notable keywords used in the glosses: aulan'den pronoun precession (indicated e.g. `{PROX.3P:ilsha/her}` for `teir`)
 - `1P`: first person
 - `2P`: second person
 - `3P`: third person
@@ -113,12 +114,12 @@ WIP pool of additional verb/noun aspects
 
 other conventions
 - `Sun`: capitalization indicates propering {rather than `PROP\`}
-- `A·B`: loose morpheme-prosodic boundary with TahBip `·`
+- `A·B`: loose morpheme-prosodic boundary with TahBip `·` (using a different character than the KinSyl `ᐧ`)
 - `A:B`: tight morpheme boundary
 - `A-B`: `A` inflected with `B`
 - `A-Ø`: non-overt element / zero-derivation
   * typically bare verb stem into noun, e.g. `naĩni-Ø` -> `{nothing/not:be-NMLZ}`
 - `{A/B}`: hĩrin'mĩm branches or alternate glosses
-- `?PIN`: untranslated or unknown for the time being
+- `?PIN`: untranslated or unknown / uncertain for the time being
 - `*that`: ungrammatical / colloqualism / approximate translation
 - `!*meat`: neheh'rĩm / odd or improper usage

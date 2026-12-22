@@ -36,8 +36,8 @@ And Eternity in an Hour.
     Raaufĩr
     {*Infinity/world.tree/All:branch}
 
-    a·terchi·hit                        ute-m
-    in·{palm/embrace/?TER:hinge}·center hold-NMLZ
+    a·terchi·hit                             ute-m
+    in·{palm/grasp/embrace/TER:hinge}·center hold-NMLZ
 
     che·an·IhTah          Raaulaaun               ·usre-m.
     and·in·{hour/One:Cut} {*Eternity/all:lengths} ·through:{gallop/run/go}-NMLZ

@@ -13,7 +13,7 @@ Fĩmir yiyi'lushi
 a'Rĩf yikisheshi  
 an'Te rĩ'TEI'yoshi  
 an'RAAU hekorin'she  
-Rauufĩm enilushi.
+Raaufĩm enilushi.
 
 I am that I am more,  
 That more may live,  
@@ -33,13 +33,13 @@ That All may live.
     Friend-IR more~more·live-SHI
 
     a·Rĩf      yiki-she-shi
-    in·Freedom more:?KI-?SHE-SHI
+    in·Freedom more:{guide/cultivate}-SHE-SHI
 
     an·Te rĩ·TEI·yoshi
-    to·Me speak·MPROP\{Tei/Self}·{emblem/?YO:write}
+    to·Me speak·MPROP\{Tei/Self}·{emblem/declare:write}
 
     an·RAAU      hekorin·she
     to·MPROP\All {understand/know:reason}·SHE
 
-    Rauufĩm    enilu-shi.
+    Raaufĩm    enilu-shi.
     All:friend {flourish/expand:live}-SHI.

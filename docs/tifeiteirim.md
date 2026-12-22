@@ -7,8 +7,8 @@ Ihfĩ'Aaufĩ'feĩre'LoTai, tihnym'hı̊quae'FeĩTei liti'enihĩarm, cheli an'Raa
 ᒉᐧᒥᑐᔐ ᐅᔕᐧ᙮ᕓᐤ᙮ᑌᐤᐧᔭᐧ᙮ᑕᐃ᙮ᕇᒻᐧᑮᐤᕾ ᕋᐄᐧᑭᐁᓐᕂᐤ ᐁᓪᑕᐧᑮᕆᓐᐧᒦᕕ ᐁᕐᐧ᙮ᑕᐃᐧᐊᕐᑮᐊᒻ ᒉᐧᐃᓪᔕᐧ᙮ᕓᐤ᙮ᑌᐤᐧᔭᐧ᙮ᓘ᙮ᕇᒻᐧᑮᐤᕾ ᕋᐄᐧ᙮ᑕᐃ᙮ᕓᐤ ᐁᕐᐧ᙮ᓗᐧᑮᒍᐊᒻ.  
 Che'midoshe, ozha'FeĩTei'ya'TaiRĩm'hı̊quae raĩ'kienreĩ elta'hĩrin'mĩfi er'Tai'arhĩam, che'ilsha'FeĩTei'ya'LuRĩm'hı̊quae raĩ'TaiFeĩ er'Lo'hĩchoam.
 
-ᓘᐧᒥᔑ ᑎᐧ᙮ᕓᐤ᙮ᑌᐤ ᓖᕖᐧᐃᔕᒻ ᐁᕐᐧᕌᑮᕐᐧᓛᒻ ᐊᓐᐧᐄᓪᕖᒥᕐᐧᕋᐄᐧᑭᓂᒻᐧᑮᕐᐧᐃᕐ.  
-Lu'mishi, ti'FeĩTei lĩfi'isham er'rauhĩrrh'laum an'ilfĩmir'raĩ'hnym'hĩrrh'ir.
+ᓘᐧᒥᔑ ᑎᐧ᙮ᕓᐤ᙮ᑌᐤ ᓖᕕᐧᐃᔕᒻ ᐁᕐᐧᕌᑮᕐᐧᓛᒻ ᐊᓐᐧᐄᓪᕖᒥᕐᐧᕋᐄᐧᑭᓂᒻᐧᑮᕐᐧᐃᕐ.  
+Lu'mishi, ti'FeĩTei ?lĩfi'isham er'rauhĩrrh'laum an'ilfĩmir'raĩ'hnym'hĩrrh'ir.
 
 ᐋᐤᕇᓪᐧ᙮ᓗ᙮ᑕᐃᐧᕓᐤᕂᒻ ᐃᓪᔕᐧ᙮ᕓᐤ᙮ᑌᐤ ᙮ᓀᕝ᙮ᑫᒡ ᐁᓂᐊᕐ. ᑭᓂᒥᕐ ᐊᕐ᙮ᓱᐧᓘᑐᔕᒻ ᐊᐧᐅᔕᐧ᙮ᕓᐤ᙮ᑌᐤᐧᑮᕆᕐᐧ᙮ᕓᐤ᙮ᑕᐃ ᒉᓄ ᐆᔅᐧᑌᐃᕐᐧ᙮ᕓᐤ᙮ᓃᕝ᙮ᓘᓛᐤᒻ ᓓᓇᔾᐧᔭᒻ ᐊᓐᐧ᙮ᓃᒻ᙮ᑯᕐ.  
 Aaurĩl'LoTai'feĩrem, ilsha'FeĩTei NefKets eniar. Hnymir arSo'ludosham a'ozha'FeĩTei'hĩrir'FeĩTai, cheno us'teir'FeĩNĩfLulaaum lenaw'yam an'NĩmKor.
@@ -85,7 +85,7 @@ Che'osha'FeĩTei er'TaHĩrli qurĩam a'Lo'che Tai'che che'li er'FĩmRĩmi a'Quae
     in·older·Sister ·guide-IR·Beauty:Sun,
     
     cheno us·te-ir·FeĩNĩfLulaaum
-    but   through·{PROX.3P/she}-IR·Beauty:Night:{dream/{Moon/Live}land}
+    but   through·{PROX.3P:ilsha'FeĩTei/she}-IR·Beauty:Night:{dream/{Moon/Live}land}
     
     lenaw·yam  an·NĩmKor.
     wander·YAM in·{delusion/Dream:Disorder}.
@@ -99,8 +99,8 @@ Che'osha'FeĩTei er'TaHĩrli qurĩam a'Lo'che Tai'che che'li er'FĩmRĩmi a'Quae
     er·ur{·}hĩLo          ·naĩkote-am.
     OBJ·down{·}guide:Moon ·not·allow-AM.
 
-    osha·FeĩTei  ilsha·le              ·antaurĩdo-am,
-    older·Sister younger·{MEDI.3P/her} ·{reason/to:truth:speak}:try-AM,
+    osha·FeĩTei  ilsha·le                    ·antaurĩdo-am,
+    older·Sister younger·{MEDI.3P:ilsha/her} ·{reason/to:truth:speak}:try-AM,
     
     no·le             ·es·le-ir              ·TherKets
     but·{MEDI.3P/she} ·from·{MEDI.3P/she}-IR ·{heartbreak/Heart:Thorn}
@@ -132,8 +132,8 @@ Che'osha'FeĩTei er'TaHĩrli qurĩam a'Lo'che Tai'che che'li er'FĩmRĩmi a'Quae
     ruhreĩ·am
     {battled/guard:reveal}-AM
     
-    che·le            ·a·NaĩTahLaaun              ·chotar·mi-am
-    and·{MEDI.3P/her} ·to·{endless/No:Cut}:Length ·{imprisoned/gather:confine}·do-AM
+    che·le                         ·a·NaĩTahLaaun              ·chotar·mi-am
+    and·{MEDI.3P:ilsha'FeĩTei/her} ·to·{endless/No:Cut}:Length ·{imprisoned/gather:confine}·do-AM
     
     a·LoTar.
     to·Moon:Prison.
