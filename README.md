@@ -11,6 +11,8 @@ Quaehĩrrh'rĩm Language Project
 >
 > -- Wes Fineday, for [CBC News](https://newsinteractives.cbc.ca/longform/a-question-of-legacy-cree-writing-and-the-origin-of-the-syllabics/), June 2020
 
+*a work-in-progress artlang from another dimension; [sample here](https://gist.github.com/SFTwilight/1edbe54b59bbcb5ec5b585cea72da806) or [in `docs/`](docs/)*
+
 index of materials
 * [`KinSyl.md`](KinSyl.md) -- aultum'shi syllabary, coinciding with Unicode Canadian Syllabics
 * [`HirShi.md`](HirShi.md) -- notes on HĩrShi and KanShi ideographic characters
